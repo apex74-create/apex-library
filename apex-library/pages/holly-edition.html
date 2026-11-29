@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holly — Half Operator Edition · Apex Library</title>
+<style>
+  :root{
+    --bg:#07040e; --ink:#f5f3ff; --soft:#ede9fe; --dim:#a78bfa; --faint:#8b5cf6;
+    --line:#6d28d9; --deep:#2e1065; --plate:rgba(46,16,101,.42); --plate2:rgba(76,29,149,.20);
+    --chip:#7c3aed; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-text-size-adjust:100%}
+  canvas#dragons{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;display:block}
+  #scrim{position:fixed;inset:0;background:#07040e;opacity:0;z-index:0;pointer-events:none}
+  main{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:14px 14px 40px}
+  .plate{background:var(--plate);border:1px solid var(--line);border-radius:var(--radius);
+    padding:16px;margin:0 0 14px;backdrop-filter:blur(3px)}
+  .plate.flash{outline:2px solid var(--faint);outline-offset:2px}
+  h1{font-size:26px;line-height:1.15;margin:2px 0 4px;letter-spacing:.04em}
+  h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 10px}
+  h3{font-size:18px;margin:0 0 4px}
+  p{margin:6px 0;line-height:1.45;color:var(--soft)}
+  .small{font-size:13px;color:var(--dim)}
+  .tiny{font-size:12px;color:var(--dim)}
+  a{color:#c4b5fd}
+  .btn{display:inline-block;background:var(--plate2);border:1px solid var(--faint);color:var(--ink);
+    border-radius:12px;padding:10px 14px;font-size:15px;text-decoration:none;cursor:pointer;
+    font-family:inherit;text-align:center}
+  .btn:active{background:var(--deep)}
+  .btn.primary{background:var(--chip);border-color:#c4b5fd;font-weight:600}
+  /* ---- the wallpaper face ---- */
+  #face{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-start}
+  #clock{font-size:52px;font-weight:200;letter-spacing:.02em;line-height:1;margin:10px 0 0}
+  #dateline{color:var(--dim);font-size:15px;margin:2px 0 12px}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+  .tile{background:var(--plate);border:1px solid var(--line);border-radius:14px;padding:12px;min-height:86px}
+  .tile .k{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+  .tile .v{font-size:22px;margin:4px 0 2px}
+  .tile .s{font-size:12px;color:var(--soft);line-height:1.35}
+  .tile a{text-decoration:none}
+  /* ---- the remote ---- */
+  #summon{position:fixed;top:10px;right:10px;z-index:5;background:var(--deep);
+    border:1px solid var(--faint);color:var(--ink);border-radius:12px;padding:10px 13px;
+    font-size:13px;letter-spacing:.12em;cursor:pointer;font-family:inherit}
+  #remote{display:none}
+  #remote.open{display:block}
+  .rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+  .rgrid .btn{padding:13px 6px;font-size:14px}
+  .rgrid .wide{grid-column:span 3}
+  .rlabel{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);margin:12px 0 6px}
+  /* ---- shelf ---- */
+  .card{background:var(--plate);border:1px solid var(--line);border-radius:var(--radius);
+    padding:15px 16px;margin:0 0 12px}
+  .card .row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .grade{flex:none;font-size:12px;font-weight:700;letter-spacing:.06em;border-radius:999px;
+    padding:5px 10px;border:1px solid #c4b5fd;background:var(--chip);color:#fff}
+  .grade.minus{background:transparent;color:#c4b5fd;border-color:var(--faint)}
+  .hers{font-style:italic;color:var(--soft)}
+  .desk{font-size:13px;color:var(--dim);border-top:1px solid var(--deep);margin-top:9px;padding-top:8px}
+  .card .btn{margin-top:10px}
+  /* ---- ingest + feed ---- */
+  .chan{border:1px solid var(--deep);border-radius:14px;padding:12px;margin:0 0 10px;background:rgba(7,4,14,.35)}
+  .chan .st{font-size:13px;color:var(--soft)}
+  .ok{color:#c4b5fd;font-weight:600}
+  .warn{color:#ede9fe;font-weight:600}
+  label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:10px 0 4px}
+  input[type=text],textarea{width:100%;background:rgba(7,4,14,.6);border:1px solid var(--line);
+    border-radius:10px;color:var(--ink);padding:10px;font-size:15px;font-family:inherit}
+  textarea{min-height:58px;resize:vertical}
+  input[type=file]{color:var(--soft);font-size:13px;margin:6px 0}
+  ul.feed{list-style:none;margin:8px 0 0;padding:0}
+  ul.feed li{border-top:1px solid var(--deep);padding:9px 0}
+  ul.feed .t{font-weight:600}
+  ul.feed .w{font-size:12px;color:var(--dim)}
+  ul.feed .x{float:right;background:none;border:1px solid var(--deep);color:var(--dim);
+    border-radius:8px;padding:3px 8px;cursor:pointer;font-family:inherit}
+  table.mini{width:100%;border-collapse:collapse;font-size:13px}
+  table.mini td{padding:5px 4px;border-top:1px solid var(--deep);color:var(--soft);vertical-align:top}
+  footer{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:0 14px 34px;color:var(--dim);font-size:12px;line-height:1.5}
+</style>
+</head>
+<body>
+<canvas id="dragons"></canvas>
+<div id="scrim"></div>
+<button id="summon" type="button">REMOTE</button>
+
+<main>
+  <!-- ================= THE WALLPAPER FACE ================= -->
+  <section class="plate" id="face" data-sec="Wallpaper">
+    <p class="small" style="letter-spacing:.14em">APEX AIR SOLUTIONS · THE APEX LIBRARY</p>
+    <h1>HOLLY</h1>
+    <p style="margin:0">Half Operator Edition — your remote, your widgets,<br>your shelf, your dragons.</p>
+    <p class="small">Licence: Holly · Half Operator · theonlysilk.exe@gmail.com</p>
+    <div id="clock">--:--</div>
+    <p id="dateline">…</p>
+    <div class="tiles">
+      <div class="tile"><div class="k">Library</div><div class="v" id="tile-lib">…</div><div class="s" id="tile-lib-s">reading the shelf</div></div>
+      <div class="tile"><div class="k">My grades</div><div class="v" id="tile-grades">…</div><div class="s">saved on this device by your test bed</div></div>
+      <div class="tile"><div class="k">My feed</div><div class="v" id="tile-feed">…</div><div class="s" id="tile-feed-s">nothing in the feed yet</div></div>
+      <div class="tile"><a href="#dragons-sec"><div class="k">Dragons</div><div class="v">2 pieces</div><div class="s">your wallpaper + your egg hatch face</div></a></div>
+    </div>
+    <p class="tiny" style="margin-top:12px">The scene behind this page is your own wallpaper's art engine, running live: your tail-chasing dragon in the middle, purple dragons flying, purple 0s and 1s falling. Purples only.</p>
+  </section>
+
+  <!-- ================= THE REMOTE ================= -->
+  <section class="plate" id="remote" data-sec="Remote">
+    <h2>The Remote</h2>
+    <p class="small">This remote runs this page — every button does something real here. It is not the TV remote; that is a separate house build.</p>
+    <div class="rlabel">Scene</div>
+    <div class="rgrid">
+      <button class="btn" id="r-power" type="button">POWER · PAUSE DRAGONS</button>
+      <button class="btn" id="r-glow-dn" type="button">GLOW −</button>
+      <button class="btn" id="r-glow-up" type="button">GLOW +</button>
+    </div>
+    <div class="rlabel">Channels — jump the deck</div>
+    <div class="rgrid">
+      <button class="btn" id="r-ch-dn" type="button">CH −</button>
+      <button class="btn" id="r-ch-up" type="button">CH +</button>
+      <button class="btn" id="r-home" type="button">HOME</button>
+    </div>
+    <div class="rlabel">Go</div>
+    <div class="rgrid">
+      <a class="btn" href="portal.html">THE DOOR</a>
+      <a class="btn" href="player.html">MUSIC PLAYER</a>
+      <a class="btn" href="../../index.html">TEST BED</a>
+      <a class="btn wide" href="#shelf">MY GAME SHELF</a>
+    </div>
+    <p class="tiny" id="remote-state">Dragons: running · Glow: full</p>
+  </section>
+
+  <!-- ================= HER GAME SHELF ================= -->
+  <section class="plate" id="shelf" data-sec="Shelf">
+    <h2>My Game Shelf</h2>
+    <p class="small">The grades on these cards are yours, from your report card of Nov 27, 2026 — shown as you gave them. Where the desk fixed something after your card, the card says so; the re-grade is yours.</p>
+
+    <div class="card">
+      <div class="row"><h3>Apex Brickwall</h3><span class="grade">CHECK PLUS</span></div>
+      <p>A paddle-and-blocks breaker. House-original, plays offline.</p>
+      <p class="hers">Your card: works — paddle-corner clip is hard, one ball "kind of meh."</p>
+      <p class="desk">Desk state: as graded. A CHECK PLUS shelf is frozen — nothing moves without your word.</p>
+      <a class="btn primary" href="../games/apex-brickwall.html">PLAY</a>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Apex Fishing — The Ladder</h3><span class="grade">CHECK PLUS</span></div>
+      <p>One fishing game, ten fish on a ladder — your design: one app, new fish as you climb.</p>
+      <p class="hers">Your card: "Other than that, decent" — with one defect named: Hold for Reel died when your finger slid along the button.</p>
+      <p class="desk">Desk state: fixed since your card — the hold now keeps reeling when your finger slides along the button, and only lets go when you do. Your re-grade decides.</p>
+      <a class="btn primary" href="../games/fishing-ladder.html">PLAY</a>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Apex Door — Portal Page</h3><span class="grade">CHECK PLUS</span></div>
+      <p>The Door's front page — the portal the whole shelf hangs off.</p>
+      <p class="hers">Your card: "Works fine."</p>
+      <p class="desk">Desk state: as graded. Frozen with the other CHECK PLUS pieces.</p>
+      <a class="btn primary" href="portal.html">OPEN</a>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Lunar Lander</h3><span class="grade minus">CHECK MINUS</span></div>
+      <p>A landing game that teaches patience, understanding and calculation — the owner's definition, and the slowness is the point of it.</p>
+      <p class="hers">Your card: thrust abysmally slow next to near-instant left/right; boring; you wanted obstacles.</p>
+      <p class="desk">Desk state: LEFT EXACTLY AS IT WAS — the owner's named leave-it. The game did not change; your grade stands as given.</p>
+      <a class="btn" href="../games/lunar-lander.html">PLAY</a>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Asteroids Deluxe</h3><span class="grade minus">CHECK MINUS</span></div>
+      <p>Asteroids, house build — rotate, thrust, fire.</p>
+      <p class="hers">Your card: rotate buttons stuck under other buttons; the title text clipped off-screen.</p>
+      <p class="desk">Desk state: fixed since your card — the four control plates ride one deck with no overlaps, and the title is measured to fit the screen. Your re-grade decides.</p>
+      <a class="btn" href="../games/asteroids.html">PLAY</a>
+    </div>
+
+    <div class="card">
+      <div class="row"><h3>Star Hunter</h3><span class="grade minus">CHECK MINUS</span></div>
+      <p>Steer the bubble by tilt; hunt the light.</p>
+      <p class="hers">Your card: inverted movement threw you; sensitivity too high, almost impossible to control.</p>
+      <p class="desk">Desk state: fixed since your card — the bubble now runs buoyant on both axes (no more inversion) and the sensitivity is turned down. Your re-grade decides.</p>
+      <a class="btn" href="../games/star-hunter.html">PLAY</a>
+    </div>
+    <p class="tiny">The ten fishing species installers and the rest of the Library live on your test bed and the arcade shelf — this shelf is the games you graded, in your words.</p>
+  </section>
+
+  <!-- ================= THE INGEST ================= -->
+  <section class="plate" id="ingest" data-sec="Ingest">
+    <h2>The Ingest — What This Page Takes In</h2>
+    <div class="chan">
+      <h3>1 · The Library catalogue</h3>
+      <p class="st" id="ing-cat">Reading the shelf…</p>
+    </div>
+    <div class="chan">
+      <h3>2 · My test-bed grades</h3>
+      <p class="st" id="ing-grades">Reading this device…</p>
+      <div id="ing-grades-list"></div>
+    </div>
+    <div class="chan">
+      <h3>3 · My feed</h3>
+      <p class="st" id="ing-feed">Reading this device…</p>
+    </div>
+    <div class="chan">
+      <h3>4 · A grades file, handed in</h3>
+      <p class="st">Pick the grades file your test bed exports (<span class="tiny">holly-test-bed-grades.txt</span>) and this page reads it back to you here.</p>
+      <input type="file" id="grades-file" accept=".txt,text/plain">
+      <p class="st" id="ing-file-state">No file handed in yet.</p>
+      <div id="ing-file-list"></div>
+    </div>
+    <h3 style="margin-top:14px">The honest shape of it</h3>
+    <p>IN: the Library catalogue, read from this same shelf each time the page opens — so the counts above are the shelf's own, not typed in. Your grades, read from what your test bed saved on this device. Entries you type into My Feed. Files you hand it.</p>
+    <p>WHERE IT LIVES: on this device, in this browser's own storage. Nothing is uploaded. There is no server, no account, and no sync — open this page on a different device and it starts empty there. Clearing this browser's site data clears everything this page saved.</p>
+    <p>WHAT IT DOES NOT DO: it never writes to the Library, never sends anything anywhere, and never grades anything for you. If a pull fails, the plate above says so in plain words — nothing on this page waits forever or fails quiet.</p>
+  </section>
+
+  <!-- ================= MY FEED ================= -->
+  <section class="plate" id="feed" data-sec="Feed">
+    <h2>My Feed</h2>
+    <p class="small">Your own intake line: links, notes, things to come back to. Saved on this device only.</p>
+    <form id="feed-form">
+      <label for="feed-title">Title</label>
+      <input type="text" id="feed-title" maxlength="120" placeholder="What is it?">
+      <label for="feed-body">Note or link</label>
+      <textarea id="feed-body" maxlength="600" placeholder="The note, or paste the link"></textarea>
+      <p><button class="btn primary" type="submit">ADD TO MY FEED</button></p>
+    </form>
+    <p class="st" id="feed-state"></p>
+    <ul class="feed" id="feed-list"></ul>
+    <div class="rlabel">Feed file — out and back in</div>
+    <p>
+      <button class="btn" id="feed-export" type="button">EXPORT MY FEED (.json)</button>
+    </p>
+    <label for="feed-import">Import a feed file</label>
+    <input type="file" id="feed-import" accept=".json,application/json">
+    <p class="st" id="feed-import-state"></p>
+  </section>
+
+  <!-- ================= THE DRAGONS ================= -->
+  <section class="plate" id="dragons-sec" data-sec="Dragons">
+    <h2>The Dragons</h2>
+    <div class="card">
+      <div class="row"><h3>Holly Dragon Wallpaper</h3></div>
+      <p>Your live wallpaper, built to your spec on Nov 25, 2026: your tail-chasing dragon in the center, real purple dragons flying all around, all the time, and a waterfall of 0s and 1s in purple. Purples only — zero pink. No permissions, no network, fully offline.</p>
+      <p class="desk">The scene running behind this page is this wallpaper's own art engine. The installer below is the Android build (95,652 bytes, package com.apexairsolutions.hollydragon).</p>
+      <a class="btn primary" href="../faces/holly-dragon-wallpaper.apk">INSTALL THE WALLPAPER (.apk)</a>
+    </div>
+    <div class="card">
+      <div class="row"><h3>Holly's Dragon Egg Hatch — Watch Face</h3></div>
+      <p>Your wireframe dragon-egg hatch face (v1) — the rib-fan wing style the wallpaper's dragons wear. Opens in the browser; 25,559 bytes.</p>
+      <a class="btn primary" href="../faces/holly-dragon-egg-hatch-face.html">OPEN THE FACE</a>
+    </div>
+    <p class="tiny">Original house dragon art only — drawn for you, in your colours.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Apex Air Solutions · Holly — Half Operator Edition · One page, built from the Apex Library shelf, in the Library's own pages folder.</p>
+  <p>The grades on the shelf are Holly's, from her report card of Nov 27, 2026. Desk states are the desk's. The re-grades are Holly's.</p>
+</footer>
+
+<script>
+"use strict";
+/* =====================================================================
+   HOLLY DRAGON WALLPAPER — shared art engine, ported from the reference
+   implementation (~/workspace/holly-dragon-wallpaper/preview.html),
+   which the Android WallpaperService ports function-for-function.
+   Her spec: CENTER — her dragon chasing its own tail, a wireframe
+   dragon curled into a ring, slowly rotating, body undulating, rib-fan
+   wings flapping. BACKGROUND, ALL THE TIME — smaller real purple
+   dragons flying looping paths. WATERFALL — Matrix rain of 0s and 1s,
+   IN PURPLE. PALETTE LAW: purples only, zero pink, near-black field.
+   ===================================================================== */
+var COL = {
+  bg:        "#07040e",
+  nebulaA:   "rgba(76,29,149,0.10)",
+  nebulaB:   "rgba(59,20,112,0.08)",
+  wfShades:  ["#2e1065", "#4c1d95", "#6d28d9", "#8b5cf6", "#a78bfa"],
+  wfHead:    "#c4b5fd",
+  farBody:   "#4c1d95", farLine:  "#6d28d9",
+  midBody:   "#5b21b6", midLine:  "#8b5cf6",
+  nearBody:  "#6d28d9", nearLine: "#a78bfa",
+  heroDeep:  "#5b21b6",
+  heroBody:  "#7c3aed",
+  heroCore:  "#8b5cf6",
+  heroLine:  "#a78bfa",
+  heroHi:    "#c4b5fd",
+  heroGlow:  "rgba(124,58,237,",
+  wingFillFar:  "rgba(76,29,149,0.30)",
+  wingFillNear: "rgba(109,40,217,0.34)",
+  wingFillHero: "rgba(109,40,217,0.38)"
+};
+function RNG(seed) { this.s = seed >>> 0; }
+RNG.prototype.next = function () {
+  this.s = (this.s * 1664525 + 1013904223) >>> 0;
+  return this.s / 4294967296;
+};
+RNG.prototype.range = function (a, b) { return a + (b - a) * this.next(); };
+
+var wf = null;
+function wfInit(W, H) {
+  var fs = Math.max(13, Math.round(W / 27));
+  var cols = Math.ceil(W / fs) + 1;
+  var rng = new RNG(1907);
+  var drops = [];
+  for (var i = 0; i < cols; i++) {
+    drops.push({
+      x: i * fs, fs: fs,
+      y: rng.range(-30, H / fs + 10),
+      speed: rng.range(5.5, 13.5),
+      len: Math.round(rng.range(9, 24)),
+      seed: Math.round(rng.range(0, 997))
+    });
+  }
+  wf = { drops: drops, fs: fs, rows: Math.ceil(H / fs) + 2 };
+}
+function wfDraw(g, W, H, t, dt) {
+  var fs = wf.fs;
+  g.textAlign = "center"; g.textBaseline = "top";
+  g.font = "bold " + fs + "px monospace";
+  for (var d = 0; d < wf.drops.length; d++) {
+    var drop = wf.drops[d];
+    drop.y += drop.speed * dt;
+    if (drop.y - drop.len > wf.rows + 2) {
+      var rng = new RNG((drop.seed * 31 + Math.floor(t * 7)) >>> 0);
+      drop.y = rng.range(-14, -2);
+      drop.speed = rng.range(5.5, 13.5);
+      drop.len = Math.round(rng.range(9, 24));
+    }
+    var headRow = Math.floor(drop.y);
+    for (var k = 0; k < drop.len; k++) {
+      var row = headRow - k;
+      if (row < -1 || row > wf.rows) continue;
+      var fade = Math.pow(1 - k / drop.len, 1.6);
+      var ch = ((d * 7 + row * 13 + drop.seed) % 2 === 0) ? "0" : "1";
+      if (k === 0) {
+        g.fillStyle = COL.wfHead; g.globalAlpha = 0.95;
+      } else {
+        g.fillStyle = COL.wfShades[Math.min(4, Math.floor(fade * 5))];
+        g.globalAlpha = 0.10 + 0.75 * fade;
+      }
+      g.fillText(ch, drop.x + fs / 2, row * fs);
+    }
+  }
+  g.globalAlpha = 1;
+}
+
+function wingPath(g, shoulder, tanX, tanY, outX, outY, S, flap, edgePts) {
+  function P(p) {
+    return [shoulder[0] + tanX * p[0] * S + outX * p[1] * S * flap,
+            shoulder[1] + tanY * p[0] * S + outY * p[1] * S * flap];
+  }
+  var edge = edgePts.map(P);
+  var path = [shoulder].concat(edge);
+  g.beginPath();
+  g.moveTo(shoulder[0], shoulder[1]);
+  for (var i = 0; i < edge.length; i++) g.lineTo(edge[i][0], edge[i][1]);
+  var low = [[-0.86, 0.10], [-0.50, 0.03], [-0.18, 0.01]];
+  for (var j = 0; j < low.length; j++) { var q = P(low[j]); g.lineTo(q[0], q[1]); }
+  g.closePath();
+  return { edge: edge, P: P };
+}
+function drawWing(g, shoulder, tanX, tanY, outX, outY, S, flap,
+                  fill, rib, edgeCol, lw) {
+  var edgePts = [[-0.16, 0.52], [-0.48, 0.74], [-0.78, 0.66], [-1.00, 0.36]];
+  var w = wingPath(g, shoulder, tanX, tanY, outX, outY, S, flap, edgePts);
+  g.fillStyle = fill; g.fill();
+  g.strokeStyle = edgeCol; g.lineWidth = lw; g.lineJoin = "round";
+  g.stroke();
+  g.strokeStyle = rib; g.lineWidth = lw * 0.8;
+  for (var i = 0; i < w.edge.length; i++) {
+    g.beginPath(); g.moveTo(shoulder[0], shoulder[1]);
+    g.lineTo(w.edge[i][0], w.edge[i][1]); g.stroke();
+  }
+}
+
+function drawHead(g, x, y, ang, s, body, line, hi) {
+  g.save(); g.translate(x, y); g.rotate(ang);
+  var skull = [[-0.42, -0.16], [0.10, -0.22], [0.52, -0.10], [0.66, 0.02],
+               [0.44, 0.10], [0.02, 0.14], [-0.36, 0.06]];
+  function poly(pts, close) {
+    g.beginPath();
+    g.moveTo(pts[0][0] * s, pts[0][1] * s);
+    for (var i = 1; i < pts.length; i++) g.lineTo(pts[i][0] * s, pts[i][1] * s);
+    if (close) g.closePath();
+  }
+  poly(skull, true);
+  g.strokeStyle = body; g.lineWidth = s * 0.30; g.globalAlpha = 0.20; g.stroke();
+  g.globalAlpha = 1;
+  g.strokeStyle = line; g.lineWidth = s * 0.075; g.lineJoin = "round"; g.stroke();
+  g.beginPath(); g.moveTo(0.02 * s, 0.10 * s); g.lineTo(0.46 * s, 0.06 * s);
+  g.strokeStyle = line; g.lineWidth = s * 0.05; g.stroke();
+  g.beginPath(); g.moveTo(-0.30 * s, -0.18 * s);
+  g.quadraticCurveTo(-0.62 * s, -0.34 * s, -0.86 * s, -0.30 * s);
+  g.strokeStyle = line; g.lineWidth = s * 0.07; g.lineCap = "round"; g.stroke();
+  poly([[-0.34, -0.10], [-0.52, 0.06], [-0.28, 0.08]], true);
+  g.strokeStyle = line; g.lineWidth = s * 0.05; g.stroke();
+  g.fillStyle = line;
+  g.beginPath(); g.arc(0.56 * s, -0.03 * s, s * 0.028, 0, 7); g.fill();
+  g.fillStyle = hi;
+  g.beginPath(); g.arc(0.16 * s, -0.08 * s, s * 0.075, 0, 7); g.fill();
+  g.fillStyle = COL.heroGlow + "0.35)";
+  g.beginPath(); g.arc(0.16 * s, -0.08 * s, s * 0.16, 0, 7); g.fill();
+  g.restore();
+}
+
+function drawFlyer(g, flap, body, line, hi, fillFar, fillNear, lw) {
+  var spine = [[-58, 3], [-42, -1], [-18, -4], [6, -4], [26, -2], [40, -5]];
+  var widths = [3, 6, 10, 11, 8, 6];
+  function spinePt(i) { return spine[i]; }
+  drawWing(g, [2, -6], -1, 0, 0, -1, 62, 0.55 + 0.45 * Math.sin(flap + 0.9),
+           fillFar, line, line, lw * 0.8);
+  g.beginPath();
+  g.moveTo(-58, 3); g.lineTo(-72, -6); g.lineTo(-67, 3); g.lineTo(-72, 12);
+  g.closePath();
+  g.strokeStyle = line; g.lineWidth = lw; g.lineJoin = "round"; g.stroke();
+  var passes = [[2.7, 0.16, body], [1.0, 1.0, body], [0.45, 0.9, line]];
+  for (var p = 0; p < passes.length; p++) {
+    g.strokeStyle = passes[p][2]; g.globalAlpha = passes[p][1];
+    g.lineCap = "round"; g.lineJoin = "round";
+    for (var i = 0; i < spine.length - 1; i++) {
+      g.beginPath();
+      g.moveTo(spinePt(i)[0], spinePt(i)[1]);
+      g.lineTo(spinePt(i + 1)[0], spinePt(i + 1)[1]);
+      g.lineWidth = Math.max(1, widths[i] * passes[p][0] * lw / 1.6);
+      g.stroke();
+    }
+  }
+  g.globalAlpha = 1;
+  g.beginPath();
+  g.moveTo(-30, 5); g.quadraticCurveTo(0, 8, 30, 3);
+  g.strokeStyle = hi; g.lineWidth = lw * 0.55; g.globalAlpha = 0.65; g.stroke();
+  g.globalAlpha = 1;
+  g.fillStyle = line;
+  [[-32, -8, 7], [-8, -10, 8], [16, -8, 7]].forEach(function (sp) {
+    g.beginPath();
+    g.moveTo(sp[0] - sp[2] * 0.5, sp[1] + 3);
+    g.lineTo(sp[0], sp[1] - sp[2]);
+    g.lineTo(sp[0] + sp[2] * 0.5, sp[1] + 3);
+    g.closePath(); g.fill();
+  });
+  g.strokeStyle = body; g.lineWidth = lw * 1.1; g.lineCap = "round";
+  [[26, 3, 24, 15], [-18, 4, -21, 16]].forEach(function (leg) {
+    g.beginPath(); g.moveTo(leg[0], leg[1]); g.lineTo(leg[2], leg[3]); g.stroke();
+    g.beginPath();
+    g.moveTo(leg[2], leg[3]); g.lineTo(leg[2] - 4, leg[3] + 3);
+    g.moveTo(leg[2], leg[3]); g.lineTo(leg[2] + 1, leg[3] + 4);
+    g.lineWidth = lw * 0.6; g.stroke();
+  });
+  drawWing(g, [10, -7], -1, 0, 0, -1, 70, 0.55 + 0.45 * Math.sin(flap),
+           fillNear, line, hi, lw);
+  drawHead(g, 46, -6, -0.05, 34, body, line, hi);
+}
+
+var flyers = null;
+function flyersInit(W, H) {
+  var rng = new RNG(4242);
+  flyers = [];
+  var tiers = [
+    { s: 0.34, body: COL.farBody,  line: COL.farLine,  hi: COL.midLine },
+    { s: 0.42, body: COL.farBody,  line: COL.farLine,  hi: COL.midLine },
+    { s: 0.52, body: COL.midBody,  line: COL.midLine,  hi: COL.nearLine },
+    { s: 0.62, body: COL.midBody,  line: COL.midLine,  hi: COL.nearLine },
+    { s: 0.74, body: COL.nearBody, line: COL.nearLine, hi: COL.heroHi }
+  ];
+  for (var i = 0; i < tiers.length; i++) {
+    flyers.push({
+      tier: tiers[i],
+      cx: W * rng.range(0.38, 0.62), cy: H * rng.range(0.30, 0.62),
+      ax: W * rng.range(0.30, 0.44), ay: H * rng.range(0.09, 0.20),
+      w1: rng.range(0.10, 0.17) * (i % 2 ? -1 : 1),
+      w2: rng.range(0.13, 0.21),
+      p1: rng.range(0, 6.28), p2: rng.range(0, 6.28),
+      flapRate: rng.range(4.6, 6.4), flapPh: rng.range(0, 6.28),
+      lw: 1.1 + tiers[i].s * 1.6
+    });
+  }
+}
+function flyersDraw(g, W, H, t) {
+  for (var i = 0; i < flyers.length; i++) {
+    var f = flyers[i];
+    var x = f.cx + f.ax * Math.sin(f.w1 * t + f.p1);
+    var y = f.cy + f.ay * Math.sin(f.w2 * t + f.p2);
+    var dx = f.ax * f.w1 * Math.cos(f.w1 * t + f.p1);
+    var dy = f.ay * f.w2 * Math.cos(f.w2 * t + f.p2);
+    var ang = Math.atan2(dy, dx);
+    var flip = Math.cos(ang) < 0;
+    g.save();
+    g.translate(x, y); g.rotate(ang);
+    if (flip) g.scale(1, -1);
+    g.scale(f.tier.s, f.tier.s);
+    drawFlyer(g, t * f.flapRate + f.flapPh,
+              f.tier.body, f.tier.line, f.tier.hi,
+              COL.wingFillFar, COL.wingFillNear, f.lw);
+    g.restore();
+  }
+}
+
+function heroDraw(g, W, H, t) {
+  var cx = W / 2, cy = H * 0.47;
+  var R = Math.min(W, H) * 0.335;
+  var rot = t * 0.16;
+  var a0 = 0.65;
+  var ARC = 4.85;
+  var lunge = 0.055 * Math.sin(t * 1.6);
+  var N = 64;
+  var pts = [], angs = [], ws = [];
+  for (var i = 0; i <= N; i++) {
+    var u = i / N;
+    var ang = a0 + rot + u * (ARC + (i === N ? lunge : 0));
+    var r = R * (1 + 0.045 * Math.sin(u * 9 - t * 2.4));
+    pts.push([cx + r * Math.cos(ang), cy + r * Math.sin(ang)]);
+    angs.push(ang);
+    ws.push((3.2 + 12.5 * Math.sin(Math.PI * Math.min(1, 0.12 + u * 1.02)))
+            * (R / 150));
+  }
+  function tangent(i) {
+    var a = pts[Math.min(N, i + 1)], b = pts[Math.max(0, i - 1)];
+    return Math.atan2(a[1] - b[1], a[0] - b[0]);
+  }
+  function outward(i) { return [Math.cos(angs[i]), Math.sin(angs[i])]; }
+
+  [0.34, 0.60].forEach(function (uu, wi) {
+    var i = Math.round(uu * N);
+    var o = outward(i);
+    var tang = tangent(i);
+    var tx = Math.cos(tang), ty = Math.sin(tang);
+    var flap = 0.72 + 0.28 * Math.sin(t * 2.0 + wi * 0.7);
+    drawWing(g, pts[i], -tx, -ty, o[0], o[1], R * 0.66, flap,
+             COL.wingFillHero, COL.heroLine, COL.heroHi, Math.max(1.4, R * 0.012));
+  });
+
+  (function () {
+    var p = pts[0], ta = tangent(0);
+    g.save(); g.translate(p[0], p[1]); g.rotate(ta);
+    var s = R * 0.16;
+    g.beginPath();
+    g.moveTo(0, 0); g.lineTo(-s * 0.9, -s * 0.55); g.lineTo(-s * 0.62, 0);
+    g.lineTo(-s * 0.9, s * 0.55); g.closePath();
+    g.strokeStyle = COL.heroLine; g.lineWidth = Math.max(1.4, R * 0.014);
+    g.lineJoin = "round"; g.stroke();
+    g.restore();
+  })();
+
+  var passes = [[2.8, 0.15, COL.heroBody], [1.55, 0.5, COL.heroBody],
+                [1.0, 1.0, COL.heroCore], [0.42, 0.95, COL.heroLine]];
+  for (var p = 0; p < passes.length; p++) {
+    g.strokeStyle = passes[p][2]; g.globalAlpha = passes[p][1];
+    g.lineCap = "round"; g.lineJoin = "round";
+    for (var i = 0; i < N; i++) {
+      g.beginPath();
+      g.moveTo(pts[i][0], pts[i][1]);
+      g.lineTo(pts[i + 1][0], pts[i + 1][1]);
+      g.lineWidth = Math.max(1, ws[i] * passes[p][0]);
+      g.stroke();
+    }
+  }
+  g.globalAlpha = 1;
+
+  g.beginPath();
+  for (var j = 4; j < N - 6; j++) {
+    var o2 = outward(j);
+    var bx = pts[j][0] - o2[0] * ws[j] * 0.42;
+    var by = pts[j][1] - o2[1] * ws[j] * 0.42;
+    if (j === 4) g.moveTo(bx, by); else g.lineTo(bx, by);
+  }
+  g.strokeStyle = COL.heroHi; g.globalAlpha = 0.5;
+  g.lineWidth = Math.max(1, R * 0.010); g.stroke(); g.globalAlpha = 1;
+
+  g.fillStyle = COL.heroLine;
+  for (var k = 5; k < N - 8; k += 5) {
+    var o3 = outward(k), ta3 = tangent(k);
+    var bx2 = pts[k][0] + o3[0] * ws[k] * 0.4;
+    var by2 = pts[k][1] + o3[1] * ws[k] * 0.4;
+    var sz = ws[k] * 0.85;
+    g.beginPath();
+    g.moveTo(bx2 - Math.cos(ta3) * sz * 0.5, by2 - Math.sin(ta3) * sz * 0.5);
+    g.lineTo(bx2 + o3[0] * sz, by2 + o3[1] * sz);
+    g.lineTo(bx2 + Math.cos(ta3) * sz * 0.5, by2 + Math.sin(ta3) * sz * 0.5);
+    g.closePath(); g.fill();
+  }
+
+  [0.22, 0.80].forEach(function (uu) {
+    var i = Math.round(uu * N);
+    var o = outward(i);
+    var ex = pts[i][0] - o[0] * R * 0.17, ey = pts[i][1] - o[1] * R * 0.17;
+    g.strokeStyle = COL.heroBody; g.lineCap = "round";
+    g.lineWidth = Math.max(1.2, ws[i] * 0.42);
+    g.beginPath(); g.moveTo(pts[i][0], pts[i][1]); g.lineTo(ex, ey); g.stroke();
+    g.lineWidth = Math.max(1, ws[i] * 0.22);
+    g.beginPath();
+    g.moveTo(ex, ey); g.lineTo(ex - o[1] * R * 0.045 - o[0] * R * 0.02,
+                               ey + o[0] * R * 0.045 - o[1] * R * 0.02);
+    g.moveTo(ex, ey); g.lineTo(ex + o[1] * R * 0.045 - o[0] * R * 0.02,
+                               ey - o[0] * R * 0.045 - o[1] * R * 0.02);
+    g.stroke();
+  });
+
+  drawHead(g, pts[N][0], pts[N][1], tangent(N), R * 0.42,
+           COL.heroBody, COL.heroLine, COL.heroHi);
+}
+
+function drawScene(g, W, H, t, dt) {
+  g.fillStyle = COL.bg; g.fillRect(0, 0, W, H);
+  var n1 = g.createRadialGradient(W * 0.24, H * 0.20, 0, W * 0.24, H * 0.20, W * 0.55);
+  n1.addColorStop(0, COL.nebulaA); n1.addColorStop(1, "rgba(0,0,0,0)");
+  g.fillStyle = n1; g.fillRect(0, 0, W, H);
+  var n2 = g.createRadialGradient(W * 0.82, H * 0.78, 0, W * 0.82, H * 0.78, W * 0.5);
+  n2.addColorStop(0, COL.nebulaB); n2.addColorStop(1, "rgba(0,0,0,0)");
+  g.fillStyle = n2; g.fillRect(0, 0, W, H);
+  wfDraw(g, W, H, t, dt);
+  flyersDraw(g, W, H, t);
+  heroDraw(g, W, H, t);
+}
+
+/* ---- boot: live scene; "#t=8.5" freezes one warmed frame (benching);
+   the remote's POWER button pauses/resumes through window.__hollyScene. */
+var canvas = document.getElementById("dragons");
+var g = canvas.getContext("2d");
+var W = 0, H = 0, last = null, simT = 0, rafId = null, sceneOn = true;
+function resize() {
+  var dpr = Math.min(1.5, window.devicePixelRatio || 1);
+  W = window.innerWidth; H = window.innerHeight;
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  wfInit(W, H); flyersInit(W, H);
+  if (!sceneOn) drawScene(g, W, H, simT, 0);
+}
+window.addEventListener("resize", resize);
+resize();
+function frame(ms) {
+  if (!sceneOn) { rafId = null; return; }
+  var t = ms / 1000;
+  var dt = last === null ? 1 / 30 : Math.min(0.05, t - last);
+  last = t; simT += dt;
+  drawScene(g, W, H, simT, dt);
+  rafId = requestAnimationFrame(frame);
+}
+var frozen = /#t=([0-9.]+)/.exec(location.hash || "");
+if (frozen) {
+  sceneOn = false;
+  simT = parseFloat(frozen[1]);
+  var warm = 0;
+  (function warmStep() {
+    for (var s = 0; s < 20 && warm < 200; s++, warm++) {
+      drawScene(g, W, H, simT, 1 / 30);
+    }
+    if (warm < 200) { requestAnimationFrame(warmStep); return; }
+    drawScene(g, W, H, simT, 0);
+    document.title = "READY";
+  })();
+} else {
+  rafId = requestAnimationFrame(frame);
+}
+document.addEventListener("visibilitychange", function () {
+  if (document.hidden) { if (rafId) cancelAnimationFrame(rafId); rafId = null; last = null; }
+  else if (sceneOn && !rafId) { rafId = requestAnimationFrame(frame); }
+});
+window.__hollyScene = {
+  toggle: function () {
+    sceneOn = !sceneOn;
+    if (sceneOn) { last = null; if (!rafId) rafId = requestAnimationFrame(frame); }
+    else { if (rafId) cancelAnimationFrame(rafId); rafId = null; }
+    return sceneOn;
+  },
+  running: function () { return sceneOn; }
+};
+</script>
+
+<script>
+"use strict";
+/* ================= page logic: clock, remote, ingest, feed ============ */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---- clock widget ---- */
+  function tickClock() {
+    var d = new Date();
+    var hh = d.getHours(), mm = ("0" + d.getMinutes()).slice(-2);
+    var h12 = hh % 12 === 0 ? 12 : hh % 12;
+    $("clock").textContent = h12 + ":" + mm + (hh < 12 ? " AM" : " PM");
+    $("dateline").textContent = d.toLocaleDateString(undefined,
+      { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  }
+  tickClock(); setInterval(tickClock, 1000);
+
+  /* ---- the remote ---- */
+  var remote = $("remote");
+  $("summon").addEventListener("click", function () {
+    remote.classList.toggle("open");
+    if (remote.classList.contains("open")) remote.scrollIntoView({ block: "nearest" });
+  });
+  var glow = 0; // scrim opacity over the scene, 0..0.6 in 0.15 steps
+  function remoteState() {
+    var on = window.__hollyScene && window.__hollyScene.running();
+    $("r-power").textContent = on ? "POWER · PAUSE DRAGONS" : "POWER · WAKE DRAGONS";
+    $("remote-state").textContent = "Dragons: " + (on ? "running" : "paused") +
+      " · Glow: " + (glow === 0 ? "full" : Math.round((1 - glow / 0.6) * 100) + "%");
+  }
+  $("r-power").addEventListener("click", function () {
+    if (window.__hollyScene) window.__hollyScene.toggle();
+    remoteState();
+  });
+  function setGlow(d) {
+    glow = Math.min(0.6, Math.max(0, Math.round((glow + d) * 100) / 100));
+    $("scrim").style.opacity = glow;
+    remoteState();
+  }
+  $("r-glow-dn").addEventListener("click", function () { setGlow(0.15); });
+  $("r-glow-up").addEventListener("click", function () { setGlow(-0.15); });
+  var secs = ["face", "remote", "shelf", "ingest", "feed", "dragons-sec"], chIdx = 0;
+  function goChannel(d) {
+    chIdx = (chIdx + d + secs.length) % secs.length;
+    var el = $(secs[chIdx]);
+    if (secs[chIdx] === "remote") remote.classList.add("open");
+    el.scrollIntoView({ block: "start" });
+    document.querySelectorAll(".plate").forEach(function (p) { p.classList.remove("flash"); });
+    el.classList.add("flash");
+    setTimeout(function () { el.classList.remove("flash"); }, 1600);
+  }
+  $("r-ch-up").addEventListener("click", function () { goChannel(1); });
+  $("r-ch-dn").addEventListener("click", function () { goChannel(-1); });
+  $("r-home").addEventListener("click", function () {
+    chIdx = 0; window.scrollTo({ top: 0 });
+  });
+  remoteState();
+
+  /* ---- ingest 1: the Library catalogue, read off this shelf ---- */
+  var NAMES = {
+    "games/apex-brickwall.html": "Apex Brickwall",
+    "games/fishing-ladder.html": "Apex Fishing — The Ladder",
+    "games/lunar-lander.html": "Lunar Lander",
+    "games/asteroids.html": "Asteroids Deluxe",
+    "games/star-hunter.html": "Star Hunter",
+    "pages/portal.html": "Apex Door — Portal Page"
+  };
+  function nameOf(path) { return NAMES[path] || path; }
+
+  fetch("../catalog.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (cat) {
+      var items = cat.items || [];
+      var byKind = {};
+      items.forEach(function (it) { byKind[it.kind] = (byKind[it.kind] || 0) + 1; });
+      $("ing-cat").innerHTML = "<span class='ok'>Pulled.</span> The catalogue on this shelf (" +
+        (cat.library || "Apex Library") + ", founded " + (cat.founded || "—") + ") carries <b>" +
+        items.length + " items</b>: " + Object.keys(byKind).sort().map(function (k) {
+          return byKind[k] + " " + k;
+        }).join(" · ") + ". Read fresh just now, off the shelf copy beside this page.";
+      $("tile-lib").textContent = items.length + " items";
+      $("tile-lib-s").textContent = (byKind.games || 0) + " games · " + (byKind.faces || 0) +
+        " faces · " + (byKind.pages || 0) + " pages";
+    })
+    .catch(function (e) {
+      $("ing-cat").innerHTML = "<span class='warn'>The catalogue pull did not land</span> (" +
+        e.message + "). This page is being read somewhere the shelf copy is not beside it — " +
+        "a saved local file, or the shelf is out of reach. Everything else on this page still works.";
+      $("tile-lib").textContent = "no pull";
+      $("tile-lib-s").textContent = "the catalogue did not land — see The Ingest";
+    });
+
+  /* ---- ingest 2: her test-bed grades, saved on this device ---- */
+  var GRADE_KEY = "holly-test-bed-grades-v2";
+  function readGrades() {
+    try { return JSON.parse(localStorage.getItem(GRADE_KEY) || "{}") || {}; }
+    catch (e) { return {}; }
+  }
+  function renderGrades() {
+    var st = readGrades(), keys = Object.keys(st), tested = 0, graded = 0, rows = [];
+    keys.forEach(function (k) {
+      var s = st[k] || {};
+      if (s.tested) tested++;
+      if (s.grade) { graded++; rows.push([k, s]); }
+    });
+    $("tile-grades").textContent = graded + " graded";
+    if (!keys.length) {
+      $("ing-grades").innerHTML = "<span class='warn'>No grades saved on this device yet.</span> " +
+        "Grades you mark on your test bed save on this device, under your own hand — when they are here, this plate reads them back.";
+      $("ing-grades-list").innerHTML = "";
+      return;
+    }
+    $("ing-grades").innerHTML = "<span class='ok'>Read.</span> Your test bed has saved marks on " +
+      "this device: <b>" + tested + " tested · " + graded + " graded</b>.";
+    if (rows.length) {
+      var h = "<table class='mini'>";
+      rows.forEach(function (r) {
+        h += "<tr><td>" + nameOf(r[0]) + "</td><td style='text-align:right'><b>" +
+          String(r[1].grade).replace(/</g, "&lt;") + "</b></td></tr>";
+      });
+      $("ing-grades-list").innerHTML = h + "</table>";
+    } else {
+      $("ing-grades-list").innerHTML = "";
+    }
+  }
+  renderGrades();
+
+  /* ---- ingest 3 + My Feed: her own entries, on this device ---- */
+  var FEED_KEY = "holly-edition-feed-v1";
+  function readFeed() {
+    try { var f = JSON.parse(localStorage.getItem(FEED_KEY) || "[]"); return Array.isArray(f) ? f : []; }
+    catch (e) { return []; }
+  }
+  function saveFeed(f) {
+    try { localStorage.setItem(FEED_KEY, JSON.stringify(f)); return true; }
+    catch (e) { return false; }
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function linkify(s) {
+    var e = esc(s);
+    return e.replace(/(https?:\/\/[^\s&]+(?:&amp;[^\s&]*)*)/g,
+      '<a href="$1" rel="noopener">$1</a>');
+  }
+  function renderFeed() {
+    var f = readFeed();
+    $("tile-feed").textContent = f.length + (f.length === 1 ? " entry" : " entries");
+    $("tile-feed-s").textContent = f.length ? ("latest: " + f[0].title) : "nothing in the feed yet";
+    $("ing-feed").innerHTML = f.length
+      ? "<span class='ok'>Read.</span> Your feed holds <b>" + f.length +
+        (f.length === 1 ? " entry" : " entries") + "</b> on this device."
+      : "<span class='warn'>Your feed is empty on this device.</span> Add the first entry below.";
+    var h = "";
+    f.forEach(function (en, i) {
+      h += "<li><button class='x' data-del='" + i + "' type='button'>remove</button>" +
+        "<span class='t'>" + esc(en.title) + "</span><br>" +
+        "<span>" + linkify(en.body) + "</span><br>" +
+        "<span class='w'>" + esc(en.when || "") + "</span></li>";
+    });
+    $("feed-list").innerHTML = h;
+    $("feed-list").querySelectorAll("[data-del]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var f2 = readFeed();
+        f2.splice(parseInt(b.getAttribute("data-del"), 10), 1);
+        saveFeed(f2); renderFeed();
+      });
+    });
+  }
+  $("feed-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var title = $("feed-title").value.trim(), body = $("feed-body").value.trim();
+    if (!title && !body) { $("feed-state").textContent = "Type a title or a note first — an empty entry takes in nothing."; return; }
+    var f = readFeed();
+    f.unshift({ title: title || "(untitled)", body: body, when: new Date().toLocaleString() });
+    if (!saveFeed(f)) { $("feed-state").textContent = "This browser would not save — its storage is full or blocked. The entry was not kept."; return; }
+    $("feed-title").value = ""; $("feed-body").value = "";
+    $("feed-state").textContent = "In. Saved on this device.";
+    renderFeed();
+  });
+  $("feed-export").addEventListener("click", function () {
+    var blob = new Blob([JSON.stringify(readFeed(), null, 2)], { type: "application/json" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "holly-edition-feed.json";
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    $("feed-import-state").textContent = "Exported — one file with everything in your feed.";
+  });
+  $("feed-import").addEventListener("change", function () {
+    var file = $("feed-import").files[0];
+    if (!file) return;
+    var rd = new FileReader();
+    rd.onload = function () {
+      try {
+        var arr = JSON.parse(String(rd.result || ""));
+        if (!Array.isArray(arr)) throw new Error("not a feed file");
+        var clean = arr.filter(function (en) { return en && (en.title || en.body); })
+          .map(function (en) {
+            return { title: String(en.title || "(untitled)").slice(0, 120),
+                     body: String(en.body || "").slice(0, 600),
+                     when: String(en.when || "") };
+          });
+        if (!clean.length) throw new Error("no entries in that file");
+        var f = readFeed().concat(clean);
+        if (!saveFeed(f)) throw new Error("this browser would not save it");
+        renderFeed();
+        $("feed-import-state").textContent = "Imported " + clean.length +
+          (clean.length === 1 ? " entry" : " entries") + " — added under what was already here.";
+      } catch (e) {
+        $("feed-import-state").textContent = "That file did not read as a feed file (" +
+          e.message + "). Nothing was added.";
+      }
+    };
+    rd.readAsText(file);
+  });
+  renderFeed();
+
+  /* ---- ingest 4: her exported grades file, read back ---- */
+  $("grades-file").addEventListener("change", function () {
+    var file = $("grades-file").files[0];
+    if (!file) return;
+    var rd = new FileReader();
+    rd.onload = function () {
+      var text = String(rd.result || "");
+      var lines = text.split(/\r?\n/), found = [], cur = null;
+      lines.forEach(function (ln) {
+        var m = /^(.+?)\s{2}\[(.+)\]\s*$/.exec(ln);
+        if (m) { cur = { title: m[1], path: m[2], grade: "", tested: "" }; found.push(cur); return; }
+        var gm = /^\s+Grade:\s*(.*)$/.exec(ln);
+        if (gm && cur) cur.grade = gm[1];
+        var tm = /^\s+Tested:\s*(.*)$/.exec(ln);
+        if (tm && cur) cur.tested = tm[1];
+      });
+      if (!found.length) {
+        $("ing-file-state").innerHTML = "<span class='warn'>No grade rows read in that file.</span> " +
+          "It does not look like a test-bed grades export — nothing was taken in.";
+        $("ing-file-list").innerHTML = "";
+        return;
+      }
+      $("ing-file-state").innerHTML = "<span class='ok'>Read.</span> " + found.length +
+        (found.length === 1 ? " graded item" : " graded items") + " in the file you handed in:";
+      var h = "<table class='mini'>";
+      found.forEach(function (r) {
+        h += "<tr><td>" + esc(r.title) + "</td><td style='text-align:right'><b>" +
+          esc(r.grade || "not graded") + "</b></td></tr>";
+      });
+      $("ing-file-list").innerHTML = h + "</table>";
+    };
+    rd.readAsText(file);
+  });
+})();
+</script>
+</body>
+</html>
