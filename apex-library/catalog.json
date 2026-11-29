@@ -36,6 +36,17 @@
    "ingested": "2026-11-26"
   },
   {
+   "name": "Holly — Half Operator Edition (remote + widget wallpaper page, data ingest, her game shelf, the dragons)",
+   "kind": "pages",
+   "path": "pages/holly-edition.html",
+   "sha256": "c024a9c0077adcf98575c9cd261d54c804c113b3cdcab9433b9b8ef2f5cce595",
+   "bytes": 43802,
+   "source": "Built Nov 28, 2026 to the owner's settled spec (Nov 26, 2026 correction: Holly's own remote control + widget wallpaper page, all the data ingest, her game shelf, the tail-chasing flying dragons — distinct from Merry's ISAWAUAP build with remote + pop-up wish picker). One self-contained page: her Dragon Wallpaper art engine running live as the wallpaper face (ported function-for-function from holly-dragon-wallpaper/preview.html), a working remote plate (scene power, glow, channel jumps, Door/player/test-bed keys), her game shelf carrying her Nov 27, 2026 report-card grades as hers (Brickwall / The Ladder / Door portal CHECK PLUS; Lunar Lander CHECK MINUS, owner's named leave-it, linked byte-identical; Asteroids Deluxe / Star Hunter CHECK MINUS with Change Group #1 fix states), an honest on-device ingest (live catalogue pull, test-bed grades read from device storage, her own feed with export/import, her exported grades file read back — nothing uploaded, no server), and her two dragon pieces. Bench: 29/29 ALL PASS (~/workspace/holly-test-bed/holly-edition-work/). Record: ~/workspace/holly-test-bed/HOLLY-EDITION-RECORD.md. NOT yet published to the test-bed repo at ingest; her on-device grade is the verdict that counts.",
+   "working_original": "/home/hatch/workspace/apex-library/pages/holly-edition.html",
+   "licence": "House-made (Apex Air Solutions)",
+   "ingested": "2026-11-28"
+  },
+  {
    "name": "Bench noise (Door player shelf tone)",
    "kind": "audio",
    "path": "audio/bench-noise.mp3",

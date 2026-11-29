@@ -5,9 +5,11 @@ The law of the shelf is in [LIBRARY.md](LIBRARY.md). Machine-readable twin: `cat
 
 **Founding ingest: 158 items · 37,594,016 bytes · 2 duplicate copies ledgered · 7 MISSING lines. Grown Nov 26, 2026 (Door arcade pass): 160 items · 37,610,577 bytes. Grown Nov 26, 2026 (estate hang-and-label pass): 166 items · 80,728,562 bytes — the five orphan native apps from the estate audit (§2) shelved under `apps/`, each with a plain NATIVE APP label and its price or a blank price where no price is ruled; the Signal Watch live wallpaper line priced $10 flat and the $150 custom live-wallpaper build offer hung, both on the owner's rulings of Nov 26, 2026. Superseded Nov 26, 2026 (vc11 battle-background pass): still 166 items · 80,749,042 bytes — the TV Remote shelf copy superseded vc8 → vc11 (+20,480 bytes). Grown Nov 26, 2026 (Holly dragon pass): 168 items · 80,870,253 bytes — Holly's wireframe dragon-egg hatch face (built Nov 9, 2026, never hung) and the Holly Dragon Wallpaper (built Nov 25, 2026) ingested to the faces shelf so both stand in Holly's test bed.**
 
+**Grown Nov 28, 2026 (Holly's own edition): 172 items · 81,103,681 bytes as catalog.json stands — Holly's Half Operator Edition page (`pages/holly-edition.html`, 43,802 B) shelved under `pages/`: her remote + widget wallpaper page, the full data ingest, her game shelf with her Nov 27, 2026 grades, and the dragons, per the owner's Nov 26, 2026 settled spec. Built and benched locally (29/29 ALL PASS); publication to the test-bed repo rides the publish PR.**
+
 | Kind | Items | Bytes |
 |---|---|---|
-| pages | 3 | 20,612 |
+| pages | 4 | 64,414 |
 | audio | 1 | 22,797 |
 | video | 5 | 12,178,021 |
 | images | 101 | 20,017,207 |
@@ -23,6 +25,7 @@ The law of the shelf is in [LIBRARY.md](LIBRARY.md). Machine-readable twin: `cat
 | Apex Door — portal page | `pages/portal.html` | 4,822 | `2c3401459eba1a34…` | House-made (Apex Air Solutions) | Apex DNS Door project (apex-dns-door/portal.html); ARCADE plate added Nov 26 2026 (local build — the portal served at 136.65.218.136 still runs the music-build plate order) | `/home/hatch/workspace/apex-dns-door/portal.html` | 2026-11-26 |
 | Apex Door — PSP-style music player page | `pages/player.html` | 12,941 | `501c5e2d4ca0d6d2…` | House-made (Apex Air Solutions) | Apex DNS Door project (apex-dns-door/player.html); MUSIC-PLAYER-RECORD.md, Nov 25 2026 | `/home/hatch/workspace/apex-dns-door/player.html` | 2026-11-26 |
 | Apex Door — arcade shelf page | `pages/arcade.html` | 2,849 | `4f4c82ca62dbda6a…` | House-made (Apex Air Solutions) | Apex DNS Door project (apex-dns-door/arcade.html); Door arcade first build, Nov 26 2026 | `/home/hatch/workspace/apex-dns-door/arcade.html` | 2026-11-26 |
+| Holly — Half Operator Edition (remote + widget wallpaper page, data ingest, her game shelf, the dragons) | `pages/holly-edition.html` | 43,802 | `c024a9c0077adcf9…` | House-made (Apex Air Solutions) | Built Nov 28, 2026 to the owner's settled spec (Nov 26, 2026 correction separating Holly's edition from Merry's): her remote control + widget wallpaper page (her Dragon Wallpaper art engine live as the face), all the data ingest (honest, on-device only — live catalogue pull, device-saved test-bed grades, her own feed with export/import, her grades file read back), her game shelf carrying her Nov 27, 2026 report-card grades as hers, and her two dragon pieces. Bench 29/29 ALL PASS; record ~/workspace/holly-test-bed/HOLLY-EDITION-RECORD.md. Not yet published at ingest; her grade is the verdict. | `/home/hatch/workspace/apex-library/pages/holly-edition.html` | 2026-11-28 |
 
 ## AUDIO (1)
 
