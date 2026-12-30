@@ -4,7 +4,7 @@
    "bytes": 18096,
    "duplicate_of": "apex_dns_door.py (project root copy)",
    "name": "Apex DNS Door resolver (durable/ copy)",
-   "note": "Identical bytes in two homes inside the Door project; not shelved — live project code, canonical home is the Door project itself.",
+   "note": "Identical bytes in two homes inside the Door project; not shelved \u2014 live project code, canonical home is the Door project itself.",
    "sha256": "80569c8725c83ea22bce534375a49f44ff98f7f5088cb8c41b02f3868345658d",
    "source_path": "~/workspace/apex-dns-door/durable/apex_dns_door.py"
   },
@@ -12,7 +12,7 @@
    "bytes": 1236682,
    "duplicate_of": "door_blocklist.txt (project root copy)",
    "name": "Door blocklist (durable/ copy)",
-   "note": "Identical bytes in two homes inside the Door project; not shelved — live project data.",
+   "note": "Identical bytes in two homes inside the Door project; not shelved \u2014 live project data.",
    "sha256": "58574366aff796c653917df4f19a406822722c6679a3da876c981e8045738dcc",
    "source_path": "~/workspace/apex-dns-door/durable/door_blocklist.txt"
   }
@@ -24,10 +24,10 @@
    "ingested": "2026-11-26",
    "kind": "pages",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Door — portal page",
+   "name": "Apex Door \u2014 portal page",
    "path": "pages/portal.html",
    "sha256": "2c3401459eba1a34f298116c77d8f09aab719d38ef8a480b66f1c9285c54699c",
-   "source": "Apex DNS Door project (apex-dns-door/portal.html); ARCADE plate added Nov 26 2026 (local build — the portal served at 136.65.218.136 still runs the music-build plate order)",
+   "source": "Apex DNS Door project (apex-dns-door/portal.html); ARCADE plate added Nov 26 2026 (local build \u2014 the portal served at 136.65.218.136 still runs the music-build plate order)",
    "working_original": "/home/hatch/workspace/apex-dns-door/portal.html"
   },
   {
@@ -35,10 +35,10 @@
    "ingested": "2026-11-26",
    "kind": "pages",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Door — PSP-style music player page",
+   "name": "Apex Door \u2014 PSP-style music player page",
    "path": "pages/player.html",
    "sha256": "2f40ef559684e9b0b096978989e2650e0fac4e2cc71fcf9e2abc4656ba91d7ec",
-   "source": "Apex DNS Door project (apex-dns-door/player.html); MUSIC-PLAYER-RECORD.md, Nov 25 2026; hardened Nov 26 2026 in the arcade deploy pass — the audio graph is built only once the browser audio context is confirmed running (supersedes the first-build shelf copy)",
+   "source": "Apex DNS Door project (apex-dns-door/player.html); MUSIC-PLAYER-RECORD.md, Nov 25 2026; hardened Nov 26 2026 in the arcade deploy pass \u2014 the audio graph is built only once the browser audio context is confirmed running (supersedes the first-build shelf copy)",
    "working_original": "/home/hatch/workspace/apex-dns-door/player.html"
   },
   {
@@ -46,7 +46,7 @@
    "ingested": "2026-11-26",
    "kind": "pages",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Door — arcade shelf page",
+   "name": "Apex Door \u2014 arcade shelf page",
    "path": "pages/arcade.html",
    "sha256": "7c63427a68b2473d3e4cbfb287e9981fbc54c5f7ee761222726cc66b21cf0285",
    "source": "Apex DNS Door project (apex-dns-door/arcade.html); full fifteen-plate shelf, Nov 26 2026 arcade deploy pass (supersedes the two-game first-build shelf copy)",
@@ -57,10 +57,10 @@
    "ingested": "2026-11-28",
    "kind": "pages",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Holly — Half Operator Edition (remote + widget wallpaper page, data ingest, her game shelf, the dragons)",
+   "name": "Holly \u2014 Half Operator Edition (remote + widget wallpaper page, data ingest, her game shelf, the dragons)",
    "path": "pages/holly-edition.html",
    "sha256": "c024a9c0077adcf98575c9cd261d54c804c113b3cdcab9433b9b8ef2f5cce595",
-   "source": "Built Nov 28, 2026 to the owner's settled spec (Nov 26, 2026 correction: Holly's own remote control + widget wallpaper page, all the data ingest, her game shelf, the tail-chasing flying dragons — distinct from Merry's ISAWAUAP build with remote + pop-up wish picker). One self-contained page: her Dragon Wallpaper art engine running live as the wallpaper face (ported function-for-function from holly-dragon-wallpaper/preview.html), a working remote plate (scene power, glow, channel jumps, Door/player/test-bed keys), her game shelf carrying her Nov 27, 2026 report-card grades as hers (Brickwall / The Ladder / Door portal CHECK PLUS; Lunar Lander CHECK MINUS, owner's named leave-it, linked byte-identical; Asteroids Deluxe / Star Hunter CHECK MINUS with Change Group #1 fix states), an honest on-device ingest (live catalogue pull, test-bed grades read from device storage, her own feed with export/import, her exported grades file read back — nothing uploaded, no server), and her two dragon pieces. Bench: 29/29 ALL PASS (~/workspace/holly-test-bed/holly-edition-work/). Record: ~/workspace/holly-test-bed/HOLLY-EDITION-RECORD.md. NOT yet published to the test-bed repo at ingest; her on-device grade is the verdict that counts.",
+   "source": "Built Nov 28, 2026 to the owner's settled spec (Nov 26, 2026 correction: Holly's own remote control + widget wallpaper page, all the data ingest, her game shelf, the tail-chasing flying dragons \u2014 distinct from Merry's ISAWAUAP build with remote + pop-up wish picker). One self-contained page: her Dragon Wallpaper art engine running live as the wallpaper face (ported function-for-function from holly-dragon-wallpaper/preview.html), a working remote plate (scene power, glow, channel jumps, Door/player/test-bed keys), her game shelf carrying her Nov 27, 2026 report-card grades as hers (Brickwall / The Ladder / Door portal CHECK PLUS; Lunar Lander CHECK MINUS, owner's named leave-it, linked byte-identical; Asteroids Deluxe / Star Hunter CHECK MINUS with Change Group #1 fix states), an honest on-device ingest (live catalogue pull, test-bed grades read from device storage, her own feed with export/import, her exported grades file read back \u2014 nothing uploaded, no server), and her two dragon pieces. Bench: 29/29 ALL PASS (~/workspace/holly-test-bed/holly-edition-work/). Record: ~/workspace/holly-test-bed/HOLLY-EDITION-RECORD.md. NOT yet published to the test-bed repo at ingest; her on-device grade is the verdict that counts.",
    "working_original": "/home/hatch/workspace/apex-library/pages/holly-edition.html"
   },
   {
@@ -71,7 +71,7 @@
    "name": "Bench noise (Door player shelf tone)",
    "path": "audio/bench-noise.mp3",
    "sha256": "f5b328d063ec1695f2eec19d48c89d11f0c9f4334bad1d5828960e27597cc6e2",
-   "source": "Apex DNS Door library/ — the one track on the Door player shelf at founding",
+   "source": "Apex DNS Door library/ \u2014 the one track on the Door player shelf at founding",
    "working_original": "/home/hatch/workspace/apex-dns-door/library/bench-noise.mp3"
   },
   {
@@ -79,7 +79,7 @@
    "ingested": "2026-11-26",
    "kind": "video",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Cut A — Apex Signature Liftoff",
+   "name": "Cut A \u2014 Apex Signature Liftoff",
    "path": "video/apex-signature-liftoff.mp4",
    "sha256": "d00bc130b3c618a4e03d6eacd17b86a598f07bf83037fc378e9784c4f8418df0",
    "source": "Movie Production Line, Nov 22 2026 (your_files/movie-production/); generated illustration, labelled per standard",
@@ -90,7 +90,7 @@
    "ingested": "2026-11-26",
    "kind": "video",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Cut A — raw generation file",
+   "name": "Cut A \u2014 raw generation file",
    "path": "video/media-generation-apex-signature-liftoff-cut-a-0-ed3b2414-2e4c-412f-bd85-ace064f1c4e9.mp4",
    "sha256": "4ab057819fc4994dae8e356add79a8f7dad6d5bb478a9414ea7989a97d2a01f4",
    "source": "Movie production media-generation output, Nov 22 2026",
@@ -101,7 +101,7 @@
    "ingested": "2026-11-26",
    "kind": "video",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Cut B v1 — Apex Fishing Demo",
+   "name": "Cut B v1 \u2014 Apex Fishing Demo",
    "path": "video/apex-fishing-demo.mp4",
    "sha256": "6dd9e5ab39676018686f4350dac545c1dd416072086e391b32f211b4186ed8e8",
    "source": "Movie Production Line, Nov 22 2026; built from the fishing game's actual build captures",
@@ -112,7 +112,7 @@
    "ingested": "2026-11-26",
    "kind": "video",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Cut B v2 — Apex Fishing Demo (re-cut)",
+   "name": "Cut B v2 \u2014 Apex Fishing Demo (re-cut)",
    "path": "video/apex-fishing-demo-v2.mp4",
    "sha256": "d4c4d0b47609c1b69e2692a0581777e164affea59d3e56a3ae14d97033a1d30a",
    "source": "Movie Production Line, Nov 22 2026; owner's v2 re-cut",
@@ -167,7 +167,7 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Cut A poster — raw generation file",
+   "name": "Cut A poster \u2014 raw generation file",
    "path": "images/media-generation-apex-signature-liftoff-poster-0-0818160a-b3b0-4380-ab8f-bc137bc2dc5b.webp",
    "sha256": "5f700bc478f7324e229ecdcf2807438f9e92f6c7a73d43d36817494d46a2deae",
    "source": "Movie production media-generation output, Nov 22 2026",
@@ -189,7 +189,7 @@
    "ingested": "2026-11-26",
    "kind": "documents",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Movie Production — Standard + Asset Library",
+   "name": "Apex Movie Production \u2014 Standard + Asset Library",
    "path": "documents/movie-production-standard-2026-11-22.md",
    "sha256": "ba1b7070c5352055e4066eda8b09c3306af064aab415e3a363a6f12b8ba886ed",
    "source": "Charter of the Movie Production Line, Nov 22 2026",
@@ -200,10 +200,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Wearable bracket render — monoclizer-right-eye",
+   "name": "Wearable bracket render \u2014 monoclizer-right-eye",
    "path": "images/monoclizer-right-eye.png",
    "sha256": "60f62ab55caa79ff3ee4f8c7ee2ad9291855e7f730685abe5938169ba3c5254e",
-   "source": "Nov 22 standard §B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
+   "source": "Nov 22 standard \u00a7B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
    "working_original": "/home/hatch/workspace/wearable-bracket-rd/renders/monoclizer-right-eye.png"
   },
   {
@@ -211,10 +211,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Wearable bracket render — tri-mount-geared",
+   "name": "Wearable bracket render \u2014 tri-mount-geared",
    "path": "images/tri-mount-geared.png",
    "sha256": "1385753832a424649a0d70aa985970aee4b10d6e5580c70e7206b5594333d574",
-   "source": "Nov 22 standard §B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
+   "source": "Nov 22 standard \u00a7B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
    "working_original": "/home/hatch/workspace/wearable-bracket-rd/renders/tri-mount-geared.png"
   },
   {
@@ -222,10 +222,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Wearable bracket render — pendant-pocket-watch",
+   "name": "Wearable bracket render \u2014 pendant-pocket-watch",
    "path": "images/pendant-pocket-watch.png",
    "sha256": "a25eba610d7aa34e31c3dd913e56b88ad6a2cbc5e6c4c301a357914092b301dd",
-   "source": "Nov 22 standard §B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
+   "source": "Nov 22 standard \u00a7B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
    "working_original": "/home/hatch/workspace/wearable-bracket-rd/renders/pendant-pocket-watch.png"
   },
   {
@@ -233,10 +233,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Wearable bracket render — sports-goggle",
+   "name": "Wearable bracket render \u2014 sports-goggle",
    "path": "images/sports-goggle.png",
    "sha256": "7197ea376382540359c9465b68ed96f9e302b401d24744f62d44f47aab6881f1",
-   "source": "Nov 22 standard §B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
+   "source": "Nov 22 standard \u00a7B: wearable-bracket-rd/renders/ (Monoclizer line product renders)",
    "working_original": "/home/hatch/workspace/wearable-bracket-rd/renders/sports-goggle.png"
   },
   {
@@ -244,10 +244,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — bluegill-fight",
+   "name": "Fishing verification screen \u2014 bluegill-fight",
    "path": "images/bluegill-fight.png",
    "sha256": "518d143004fcf45a935455805890f689890955acfd67f566ab78b0e7fb321a89",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/bluegill-fight.png"
   },
   {
@@ -255,10 +255,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — bluegill-wall",
+   "name": "Fishing verification screen \u2014 bluegill-wall",
    "path": "images/bluegill-wall.png",
    "sha256": "feb6919869634d230307fa25683658e799a10ed1630bb220407c7353c0f66f11",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/bluegill-wall.png"
   },
   {
@@ -266,10 +266,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — dashboard-triangle",
+   "name": "Fishing verification screen \u2014 dashboard-triangle",
    "path": "images/dashboard-triangle.png",
    "sha256": "1d449d59c5d332f12ceb061e1596079616224823d6f29d4ccac36513879b8aeb",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/dashboard-triangle.png"
   },
   {
@@ -277,10 +277,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — distance-icon-largemouth-bass-wall",
+   "name": "Fishing verification screen \u2014 distance-icon-largemouth-bass-wall",
    "path": "images/distance-icon-largemouth-bass-wall.png",
    "sha256": "35f00327a57ddfa7ae4fcece1edff0b3aa6b3448de536a3fafb6cfeaa36b5e20",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/distance-icon-largemouth-bass-wall.png"
   },
   {
@@ -288,10 +288,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — distance-icon-michigan-steelhead-fight",
+   "name": "Fishing verification screen \u2014 distance-icon-michigan-steelhead-fight",
    "path": "images/distance-icon-michigan-steelhead-fight.png",
    "sha256": "2bb0105a30ad3df4615af07620f129855142d73b6c9021025b11f3ade3c43d4c",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/distance-icon-michigan-steelhead-fight.png"
   },
   {
@@ -299,10 +299,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — final-blue-marlin-fight",
+   "name": "Fishing verification screen \u2014 final-blue-marlin-fight",
    "path": "images/final-blue-marlin-fight.png",
    "sha256": "8144d76672f24ff17c2733950d30f409a712477b30329d1d13a2a31f081b31bf",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/final-blue-marlin-fight.png"
   },
   {
@@ -310,10 +310,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — final-blue-marlin-wall",
+   "name": "Fishing verification screen \u2014 final-blue-marlin-wall",
    "path": "images/final-blue-marlin-wall.png",
    "sha256": "e66d036a92b0733e251f54eb0d10282492e175cc291c3b5ab3de3f71a17cf8c5",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/final-blue-marlin-wall.png"
   },
   {
@@ -321,10 +321,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — final-michigan-steelhead-fight",
+   "name": "Fishing verification screen \u2014 final-michigan-steelhead-fight",
    "path": "images/final-michigan-steelhead-fight.png",
    "sha256": "020fbfe475599d741dfe7229c662c4dcfe38b72b458327acd51ca05c0a18d08e",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/final-michigan-steelhead-fight.png"
   },
   {
@@ -332,10 +332,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — final-michigan-steelhead-wall",
+   "name": "Fishing verification screen \u2014 final-michigan-steelhead-wall",
    "path": "images/final-michigan-steelhead-wall.png",
    "sha256": "8923652c33fe6db8125a3720abd8265c420c7353b6d9e7ca9629b315c400ddf5",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/final-michigan-steelhead-wall.png"
   },
   {
@@ -343,10 +343,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-blue-marlin-fight",
+   "name": "Fishing verification screen \u2014 icon-blue-marlin-fight",
    "path": "images/icon-blue-marlin-fight.png",
    "sha256": "563be282deb09dbac44868e00cd61da3ab58ac37cddf8cc0c10b92f3c2316022",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-blue-marlin-fight.png"
   },
   {
@@ -354,10 +354,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-blue-marlin-wall",
+   "name": "Fishing verification screen \u2014 icon-blue-marlin-wall",
    "path": "images/icon-blue-marlin-wall.png",
    "sha256": "c42b057d3683b148e1afa575da6979037c77b0857d95d7cf9b87df0326c0f7d1",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-blue-marlin-wall.png"
   },
   {
@@ -365,10 +365,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-bluegill-fight",
+   "name": "Fishing verification screen \u2014 icon-bluegill-fight",
    "path": "images/icon-bluegill-fight.png",
    "sha256": "faa0beeb7d3b1611d38ddcac65c32620c727f9e2fb54496de8594c8b83fbfca4",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-bluegill-fight.png"
   },
   {
@@ -376,10 +376,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-bluegill-wall",
+   "name": "Fishing verification screen \u2014 icon-bluegill-wall",
    "path": "images/icon-bluegill-wall.png",
    "sha256": "ac992277d55f2a545b827a3ad3b3d098ae94eda0b6e832bd6d03e16943e4d047",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-bluegill-wall.png"
   },
   {
@@ -387,10 +387,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-chinook-salmon-fight",
+   "name": "Fishing verification screen \u2014 icon-chinook-salmon-fight",
    "path": "images/icon-chinook-salmon-fight.png",
    "sha256": "85df26d397bc05109d349ca2b03eedd65ac59bcda14614181189df9662ad6ee1",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-chinook-salmon-fight.png"
   },
   {
@@ -398,10 +398,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-chinook-salmon-wall",
+   "name": "Fishing verification screen \u2014 icon-chinook-salmon-wall",
    "path": "images/icon-chinook-salmon-wall.png",
    "sha256": "db99a9d6a16465604fdb56d711a969e4ecc113862126f712f3e6368901247c74",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-chinook-salmon-wall.png"
   },
   {
@@ -409,10 +409,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-largemouth-bass-fight",
+   "name": "Fishing verification screen \u2014 icon-largemouth-bass-fight",
    "path": "images/icon-largemouth-bass-fight.png",
    "sha256": "76d7033594e6e6cf02b33c1f6176c21ed712a9a27308933005d0a3ceec842e6a",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-largemouth-bass-fight.png"
   },
   {
@@ -420,10 +420,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-largemouth-bass-wall",
+   "name": "Fishing verification screen \u2014 icon-largemouth-bass-wall",
    "path": "images/icon-largemouth-bass-wall.png",
    "sha256": "a3879f243c705731aa63beaf5d21966d70982a0e38402dcc9f89c0e6b15761da",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-largemouth-bass-wall.png"
   },
   {
@@ -431,10 +431,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-michigan-steelhead-fight",
+   "name": "Fishing verification screen \u2014 icon-michigan-steelhead-fight",
    "path": "images/icon-michigan-steelhead-fight.png",
    "sha256": "3c79fdc88e5134081e3d50b0fadb603f4f4e1134a6b52ed3ac45453726d6ac4e",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-michigan-steelhead-fight.png"
   },
   {
@@ -442,10 +442,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-michigan-steelhead-wall",
+   "name": "Fishing verification screen \u2014 icon-michigan-steelhead-wall",
    "path": "images/icon-michigan-steelhead-wall.png",
    "sha256": "b3e47d09523bab4bbb18889aa47cd88762266e74e2799fbdff6aad2292f1b5d8",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-michigan-steelhead-wall.png"
   },
   {
@@ -453,10 +453,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-muskie-fight",
+   "name": "Fishing verification screen \u2014 icon-muskie-fight",
    "path": "images/icon-muskie-fight.png",
    "sha256": "2ce245626272cc5ac5fe17124a91fa6a44410db3cb76381418022fbf5f1d1744",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-muskie-fight.png"
   },
   {
@@ -464,10 +464,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-muskie-wall",
+   "name": "Fishing verification screen \u2014 icon-muskie-wall",
    "path": "images/icon-muskie-wall.png",
    "sha256": "2e79fc3c9d39754a5da0aaa6e1455485a3ea9f9aca617e3f2654f0946fdc2fda",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-muskie-wall.png"
   },
   {
@@ -475,10 +475,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-northern-pike-fight",
+   "name": "Fishing verification screen \u2014 icon-northern-pike-fight",
    "path": "images/icon-northern-pike-fight.png",
    "sha256": "fbd8bbf15eaa8cfdd8563e5cd44baf13c343aff6d9746cc5028827ed5806a5eb",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-northern-pike-fight.png"
   },
   {
@@ -486,10 +486,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-northern-pike-wall",
+   "name": "Fishing verification screen \u2014 icon-northern-pike-wall",
    "path": "images/icon-northern-pike-wall.png",
    "sha256": "d47a1cce031cff12149d264a233f9943b50c1cc1e5d31da3dc3edcbc5ad0bbbf",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-northern-pike-wall.png"
   },
   {
@@ -497,10 +497,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-rainbow-trout-fight",
+   "name": "Fishing verification screen \u2014 icon-rainbow-trout-fight",
    "path": "images/icon-rainbow-trout-fight.png",
    "sha256": "050dc0392251268eb996d62a42fb431a0df3d2a5558e2e14283d3246e05acdba",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-rainbow-trout-fight.png"
   },
   {
@@ -508,10 +508,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-rainbow-trout-wall",
+   "name": "Fishing verification screen \u2014 icon-rainbow-trout-wall",
    "path": "images/icon-rainbow-trout-wall.png",
    "sha256": "ca5b75dd284a19cdaf21c25e75f569d6736b2e788111070339ec7d833e0f9151",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-rainbow-trout-wall.png"
   },
   {
@@ -519,10 +519,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-smallmouth-bass-fight",
+   "name": "Fishing verification screen \u2014 icon-smallmouth-bass-fight",
    "path": "images/icon-smallmouth-bass-fight.png",
    "sha256": "c4cdfaed8d69b5f009a8423d59edafcb1551c7c551844740c353082eb1322e96",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-smallmouth-bass-fight.png"
   },
   {
@@ -530,10 +530,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-smallmouth-bass-wall",
+   "name": "Fishing verification screen \u2014 icon-smallmouth-bass-wall",
    "path": "images/icon-smallmouth-bass-wall.png",
    "sha256": "d7316044d4f8ed34fa13837d7aabc4df580f085004cdf070b7885104f1d573a0",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-smallmouth-bass-wall.png"
   },
   {
@@ -541,10 +541,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-walleye-fight",
+   "name": "Fishing verification screen \u2014 icon-walleye-fight",
    "path": "images/icon-walleye-fight.png",
    "sha256": "7ae10bd6d7cfc82bb974693607f3a5c453a5d4f4ca457c02a678150281cdd882",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-walleye-fight.png"
   },
   {
@@ -552,10 +552,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — icon-walleye-wall",
+   "name": "Fishing verification screen \u2014 icon-walleye-wall",
    "path": "images/icon-walleye-wall.png",
    "sha256": "b07d1a91d67984b9cca60425c151d1e3f3f4fee814e4ee6b436a99df5d6eb28e",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/icon-walleye-wall.png"
   },
   {
@@ -563,10 +563,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — largemouth-bass-fight",
+   "name": "Fishing verification screen \u2014 largemouth-bass-fight",
    "path": "images/largemouth-bass-fight.png",
    "sha256": "87fe067b8addae6a0448f265529bf5f0ef023feb055835f57b09a321913467ba",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/largemouth-bass-fight.png"
   },
   {
@@ -574,10 +574,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — largemouth-bass-mounted",
+   "name": "Fishing verification screen \u2014 largemouth-bass-mounted",
    "path": "images/largemouth-bass-mounted.png",
    "sha256": "2a88a41cc678d0d5dc0aef3c1b013af46e08a2a0cc7795a5e1d08a03c7cd7895",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/largemouth-bass-mounted.png"
   },
   {
@@ -585,10 +585,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — largemouth-bass-wall",
+   "name": "Fishing verification screen \u2014 largemouth-bass-wall",
    "path": "images/largemouth-bass-wall.png",
    "sha256": "17d3555c92ba6141d9fbdec2ad6e646a956d31d16a64dca4ff0ab52dfaa20adc",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/largemouth-bass-wall.png"
   },
   {
@@ -596,10 +596,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — largemouth-fight",
+   "name": "Fishing verification screen \u2014 largemouth-fight",
    "path": "images/largemouth-fight.png",
    "sha256": "1c727df1a122031cc909b162a72d2e7e7fa09e8e881d2c3663b45ad7bfdf0de2",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/largemouth-fight.png"
   },
   {
@@ -607,10 +607,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — largemouth-mounted",
+   "name": "Fishing verification screen \u2014 largemouth-mounted",
    "path": "images/largemouth-mounted.png",
    "sha256": "a4d4009c9f764cbbf903184731b21ac97f558d1aaeab69c9ff974dcec8058ba1",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/largemouth-mounted.png"
   },
   {
@@ -618,10 +618,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — largemouth-wall",
+   "name": "Fishing verification screen \u2014 largemouth-wall",
    "path": "images/largemouth-wall.png",
    "sha256": "a3d0ff44c7e14e779f8a04203102620264d683bc9656e2325b23d76ddbdb7d4b",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/largemouth-wall.png"
   },
   {
@@ -629,10 +629,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — marlin-fight",
+   "name": "Fishing verification screen \u2014 marlin-fight",
    "path": "images/marlin-fight.png",
    "sha256": "03dc159631b99ae6598da0dcd2cdc3b126210b6c92602932554b9e2226e20ada",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/marlin-fight.png"
   },
   {
@@ -640,10 +640,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — marlin-wall",
+   "name": "Fishing verification screen \u2014 marlin-wall",
    "path": "images/marlin-wall.png",
    "sha256": "e33c9f5a050dfa8bb1aa85ca000de6145af83d80e2f1e72244d988b9eecdd51d",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/marlin-wall.png"
   },
   {
@@ -651,10 +651,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — michigan-steelhead-fight",
+   "name": "Fishing verification screen \u2014 michigan-steelhead-fight",
    "path": "images/michigan-steelhead-fight.png",
    "sha256": "7c26a2f690a3f7ba2b52992e5112a74a00d3d4a08c9473d81d0711ed7660a867",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/michigan-steelhead-fight.png"
   },
   {
@@ -662,10 +662,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — michigan-steelhead-mounted",
+   "name": "Fishing verification screen \u2014 michigan-steelhead-mounted",
    "path": "images/michigan-steelhead-mounted.png",
    "sha256": "1d25f3c37b82cab3a58e1d1284ccd6c7504f3435dfb0a1f9a9d9bd41cf220b55",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/michigan-steelhead-mounted.png"
   },
   {
@@ -673,10 +673,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — michigan-steelhead-wall",
+   "name": "Fishing verification screen \u2014 michigan-steelhead-wall",
    "path": "images/michigan-steelhead-wall.png",
    "sha256": "135fb7e2168a6007cf0fad244fc411044d93a9a800410b001e2310e6cfbcd330",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/michigan-steelhead-wall.png"
   },
   {
@@ -684,10 +684,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — steelhead2-fight",
+   "name": "Fishing verification screen \u2014 steelhead2-fight",
    "path": "images/steelhead2-fight.png",
    "sha256": "b36d68f7d4659bbaa71002ef0b669c29fc5c90215fdd645e9cd4bc3fe89071b4",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/steelhead2-fight.png"
   },
   {
@@ -695,10 +695,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — steelhead2-wall",
+   "name": "Fishing verification screen \u2014 steelhead2-wall",
    "path": "images/steelhead2-wall.png",
    "sha256": "13e3161ce5ee5fc29472416b1882d1548077cae772b5e587bde20ec02ac3324a",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/steelhead2-wall.png"
   },
   {
@@ -706,10 +706,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-aim",
+   "name": "Fishing verification screen \u2014 v11-largemouth-aim",
    "path": "images/v11-largemouth-aim.png",
    "sha256": "096c24de4daa81c518446348a06f5e539553761658ddf0d9fec0da0814c4923d",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-aim.png"
   },
   {
@@ -717,10 +717,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-eruption",
+   "name": "Fishing verification screen \u2014 v11-largemouth-eruption",
    "path": "images/v11-largemouth-eruption.png",
    "sha256": "6ae67b54e386efa669cfb9720b427f1e23c8a4f831e36c211bfcb614f8db004f",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-eruption.png"
   },
   {
@@ -728,10 +728,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-fight",
+   "name": "Fishing verification screen \u2014 v11-largemouth-fight",
    "path": "images/v11-largemouth-fight.png",
    "sha256": "59739b65791ed910050d3cc2c52eee7c8393a6dbdd04d4e674f3f6f41e665671",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-fight.png"
   },
   {
@@ -739,10 +739,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-foul",
+   "name": "Fishing verification screen \u2014 v11-largemouth-foul",
    "path": "images/v11-largemouth-foul.png",
    "sha256": "c2d4f25572e6223409445d6f92181aa5620e42d10dfc62a33e25f2542b393332",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-foul.png"
   },
   {
@@ -750,10 +750,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-moneyshot",
+   "name": "Fishing verification screen \u2014 v11-largemouth-moneyshot",
    "path": "images/v11-largemouth-moneyshot.png",
    "sha256": "7696aaeaba64b9bdbecb7bade126cceca842158eb24cfebb559493ef1931aa7f",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-moneyshot.png"
   },
   {
@@ -761,10 +761,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-setA-airborne",
+   "name": "Fishing verification screen \u2014 v11-largemouth-setA-airborne",
    "path": "images/v11-largemouth-setA-airborne.png",
    "sha256": "83f79a38011b9ab5f859b0b07beecd7e81bf3f5d9aee415bcf496951695ff18c",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-setA-airborne.png"
   },
   {
@@ -772,10 +772,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-setB-spitshake",
+   "name": "Fishing verification screen \u2014 v11-largemouth-setB-spitshake",
    "path": "images/v11-largemouth-setB-spitshake.png",
    "sha256": "761be1ca70c73a9cb3669bfdf1a2ec1589f5330eab38248efd9b5aabcaa5402b",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-setB-spitshake.png"
   },
   {
@@ -783,10 +783,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-setC-chomp",
+   "name": "Fishing verification screen \u2014 v11-largemouth-setC-chomp",
    "path": "images/v11-largemouth-setC-chomp.png",
    "sha256": "688d01841ba746f392d49a0e301f3d51b2d9c212eca06352f7ff250e5cd4c444",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-setC-chomp.png"
   },
   {
@@ -794,10 +794,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-setD-close",
+   "name": "Fishing verification screen \u2014 v11-largemouth-setD-close",
    "path": "images/v11-largemouth-setD-close.png",
    "sha256": "4d393c9c9c7c6cf2b94323eaf84c03cbaf16595a82a298e60e6b0f89733eddb4",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-setD-close.png"
   },
   {
@@ -805,10 +805,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-swallow",
+   "name": "Fishing verification screen \u2014 v11-largemouth-swallow",
    "path": "images/v11-largemouth-swallow.png",
    "sha256": "bea580f947b1fbb324cdb9722562281b342cdad9563752a073a4dd7776b212d6",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-swallow.png"
   },
   {
@@ -816,10 +816,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-largemouth-wall",
+   "name": "Fishing verification screen \u2014 v11-largemouth-wall",
    "path": "images/v11-largemouth-wall.png",
    "sha256": "9a8225d351e7105a8349d9ef54d156e2b0a22b12760b2747fd11bc00d3dc4804",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-largemouth-wall.png"
   },
   {
@@ -827,10 +827,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-aim",
+   "name": "Fishing verification screen \u2014 v11-marlin-aim",
    "path": "images/v11-marlin-aim.png",
    "sha256": "55f3ae0c395000812f437779f7828745f24e11181482d218b5f9ce025c319bae",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-aim.png"
   },
   {
@@ -838,10 +838,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-fight",
+   "name": "Fishing verification screen \u2014 v11-marlin-fight",
    "path": "images/v11-marlin-fight.png",
    "sha256": "460c11f5716b9a20d7e97c867d809c1099cdd1b6ac8277c6730e77a1ee4510c5",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-fight.png"
   },
   {
@@ -849,10 +849,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-foul",
+   "name": "Fishing verification screen \u2014 v11-marlin-foul",
    "path": "images/v11-marlin-foul.png",
    "sha256": "307f9946e461283fd764ac66c404d056b6751b5ad468dcebdcb5864ee346ff40",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-foul.png"
   },
   {
@@ -860,10 +860,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-moneyshot",
+   "name": "Fishing verification screen \u2014 v11-marlin-moneyshot",
    "path": "images/v11-marlin-moneyshot.png",
    "sha256": "a1e339a9e400b0b1c1ffe328d835cd043da337e95a59dcf8df492d5b298a3bd5",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-moneyshot.png"
   },
   {
@@ -871,10 +871,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-setA-airborne",
+   "name": "Fishing verification screen \u2014 v11-marlin-setA-airborne",
    "path": "images/v11-marlin-setA-airborne.png",
    "sha256": "ab52f82321cc236fb0af09a8dfaf3a9927d9fc64237a07bbd38e98b6a9bb459b",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-setA-airborne.png"
   },
   {
@@ -882,10 +882,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-setB-spitshake",
+   "name": "Fishing verification screen \u2014 v11-marlin-setB-spitshake",
    "path": "images/v11-marlin-setB-spitshake.png",
    "sha256": "d3443a3d6a025140cc9cad34bff5621712edda5d71d9dc5a02bc5f059c788c10",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-setB-spitshake.png"
   },
   {
@@ -893,10 +893,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-setC-chomp",
+   "name": "Fishing verification screen \u2014 v11-marlin-setC-chomp",
    "path": "images/v11-marlin-setC-chomp.png",
    "sha256": "d12f9e1a9545aa3ecfcb105795dab7a6f624a46be0ba7955ad2c4432c7bac6dd",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-setC-chomp.png"
   },
   {
@@ -904,10 +904,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-setD-close",
+   "name": "Fishing verification screen \u2014 v11-marlin-setD-close",
    "path": "images/v11-marlin-setD-close.png",
    "sha256": "97885291ce5e7a337a6a0e03eedc9106c8998e46c3f1a5d0ac8679333ce23fb3",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-setD-close.png"
   },
   {
@@ -915,10 +915,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-marlin-swallow",
+   "name": "Fishing verification screen \u2014 v11-marlin-swallow",
    "path": "images/v11-marlin-swallow.png",
    "sha256": "a4cb9e78d99bf4628d7745e1a3d0c8d7d78b07e5bc3d38f74cdc6f7833b2722f",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-marlin-swallow.png"
   },
   {
@@ -926,10 +926,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-aim",
+   "name": "Fishing verification screen \u2014 v11-pike-aim",
    "path": "images/v11-pike-aim.png",
    "sha256": "75e88949864db8197873439f791ad7c0720f48718857d88c77a9d928c72625f5",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-aim.png"
   },
   {
@@ -937,10 +937,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-fight",
+   "name": "Fishing verification screen \u2014 v11-pike-fight",
    "path": "images/v11-pike-fight.png",
    "sha256": "9d5d4e2523de793710421c996254f4087e5c5ea71ec006d60254c0373f9001ea",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-fight.png"
   },
   {
@@ -948,10 +948,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-foul",
+   "name": "Fishing verification screen \u2014 v11-pike-foul",
    "path": "images/v11-pike-foul.png",
    "sha256": "4a2231fd15fbc47a82fb46e7c82efdc9639f21d7576878b03ff0ab6e61d39d36",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-foul.png"
   },
   {
@@ -959,10 +959,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-moneyshot",
+   "name": "Fishing verification screen \u2014 v11-pike-moneyshot",
    "path": "images/v11-pike-moneyshot.png",
    "sha256": "96e49658571043d9bfca4ff5a507aecac8174d02e795b79127c7a504795cefc0",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-moneyshot.png"
   },
   {
@@ -970,10 +970,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-setA-airborne",
+   "name": "Fishing verification screen \u2014 v11-pike-setA-airborne",
    "path": "images/v11-pike-setA-airborne.png",
    "sha256": "99c1ffff91626d21eb05b9417c92c972b2a16bff926289098a09dd42e2131822",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-setA-airborne.png"
   },
   {
@@ -981,10 +981,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-setB-spitshake",
+   "name": "Fishing verification screen \u2014 v11-pike-setB-spitshake",
    "path": "images/v11-pike-setB-spitshake.png",
    "sha256": "84caa5e4eaad81edaafc0441548d50c5c387aa64723549182b381c984e5e2d51",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-setB-spitshake.png"
   },
   {
@@ -992,10 +992,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-setC-chomp",
+   "name": "Fishing verification screen \u2014 v11-pike-setC-chomp",
    "path": "images/v11-pike-setC-chomp.png",
    "sha256": "97dd509e588ebfc374ac971b9108aa9fe4a16c395a8b72a4e2a2e75c2b1920a9",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-setC-chomp.png"
   },
   {
@@ -1003,10 +1003,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-setD-close",
+   "name": "Fishing verification screen \u2014 v11-pike-setD-close",
    "path": "images/v11-pike-setD-close.png",
    "sha256": "fff3efe14bdbeac6a0f6e4ae30f5d65e5581a2015defe8de52174ca4494de65b",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-setD-close.png"
   },
   {
@@ -1014,10 +1014,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11-pike-swallow",
+   "name": "Fishing verification screen \u2014 v11-pike-swallow",
    "path": "images/v11-pike-swallow.png",
    "sha256": "6a0183777781ee3a22bb25cc32d2badabe19337a747ee4c06ec960b6ce5341dd",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11-pike-swallow.png"
   },
   {
@@ -1025,10 +1025,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11full-largemouth-fight",
+   "name": "Fishing verification screen \u2014 v11full-largemouth-fight",
    "path": "images/v11full-largemouth-fight.png",
    "sha256": "ee9def81b14df493c6c3acd233d4aa10472a8ff7bd7d20c8b53b3fe271b61b24",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11full-largemouth-fight.png"
   },
   {
@@ -1036,10 +1036,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11full-largemouth-mounted",
+   "name": "Fishing verification screen \u2014 v11full-largemouth-mounted",
    "path": "images/v11full-largemouth-mounted.png",
    "sha256": "c515b9ab2eb0fea63ea33444d03c99883fb44a4d4284ff2b43442aa8d482a9d2",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11full-largemouth-mounted.png"
   },
   {
@@ -1047,10 +1047,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11full-largemouth-wall",
+   "name": "Fishing verification screen \u2014 v11full-largemouth-wall",
    "path": "images/v11full-largemouth-wall.png",
    "sha256": "064df1e82f343ad69ecb43c36987c184fd3e628165ad3726efeacd93acebd0bb",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11full-largemouth-wall.png"
   },
   {
@@ -1058,10 +1058,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11full-steelhead-fight",
+   "name": "Fishing verification screen \u2014 v11full-steelhead-fight",
    "path": "images/v11full-steelhead-fight.png",
    "sha256": "20b1ae0d0b20e3509bf551b4aac8852d3a3f927d9aca437e4a16e03dc632bf2f",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11full-steelhead-fight.png"
   },
   {
@@ -1069,10 +1069,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v11full-steelhead-wall",
+   "name": "Fishing verification screen \u2014 v11full-steelhead-wall",
    "path": "images/v11full-steelhead-wall.png",
    "sha256": "450fccfbdd8419cb4d45b2c3aa4f4e6d2c4432e14c2b74841f82d442d054bec0",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v11full-steelhead-wall.png"
   },
   {
@@ -1080,10 +1080,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v2-largemouth-fight",
+   "name": "Fishing verification screen \u2014 v2-largemouth-fight",
    "path": "images/v2-largemouth-fight.png",
    "sha256": "7a9f21f78aa6a979faa4e8c927ef2ec58f7e10ab4763121bd3cd45d42605ae74",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v2-largemouth-fight.png"
   },
   {
@@ -1091,10 +1091,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v2-largemouth-mounted",
+   "name": "Fishing verification screen \u2014 v2-largemouth-mounted",
    "path": "images/v2-largemouth-mounted.png",
    "sha256": "af2f1eccb4c55444aebd1374cbb7aa0295f458ac5c1791feed63f741eb8c46a7",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v2-largemouth-mounted.png"
   },
   {
@@ -1102,10 +1102,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v2-largemouth-wall",
+   "name": "Fishing verification screen \u2014 v2-largemouth-wall",
    "path": "images/v2-largemouth-wall.png",
    "sha256": "3648893cf14e2177c2db3ab63b0ad9c7bb9dcd91ada1024ee92b82a3a7e10504",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v2-largemouth-wall.png"
   },
   {
@@ -1113,10 +1113,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v2-steelhead-fight",
+   "name": "Fishing verification screen \u2014 v2-steelhead-fight",
    "path": "images/v2-steelhead-fight.png",
    "sha256": "707671c3bf265755b26e8ebfa9d02b7b8f8a740d02f27f8a7208e6fb992ff9a9",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v2-steelhead-fight.png"
   },
   {
@@ -1124,10 +1124,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v2-steelhead-mounted",
+   "name": "Fishing verification screen \u2014 v2-steelhead-mounted",
    "path": "images/v2-steelhead-mounted.png",
    "sha256": "8eb052494de160b90e3b38181af693379f24eaa54104a1462b8a260cbdf10a20",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v2-steelhead-mounted.png"
   },
   {
@@ -1135,10 +1135,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing verification screen — v2-steelhead-wall",
+   "name": "Fishing verification screen \u2014 v2-steelhead-wall",
    "path": "images/v2-steelhead-wall.png",
    "sha256": "d77d3ff5ae19dfe2a71d9a4fd0e203422568f4c70928a5d476f3ff293a77a6e3",
-   "source": "Nov 22 standard §B: fishing-line-build/verify/ — actual build captures (fight/wall/mounted, dashboard, Triangle)",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/verify/ \u2014 actual build captures (fight/wall/mounted, dashboard, Triangle)",
    "working_original": "/home/hatch/workspace/fishing-line-build/verify/v2-steelhead-wall.png"
   },
   {
@@ -1146,10 +1146,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Visual stack still — 00-visual-stack-07-hollys-face-still",
+   "name": "Visual stack still \u2014 00-visual-stack-07-hollys-face-still",
    "path": "images/00-visual-stack-07-hollys-face-still.png",
    "sha256": "42bc1d2b5f607b3584c60e4497b94a102a7fa5750071fda5caca73cf5fd28c98",
-   "source": "Nov 22 standard §B: your_files/00-visual-stack-* face stills",
+   "source": "Nov 22 standard \u00a7B: your_files/00-visual-stack-* face stills",
    "working_original": "/home/hatch/workspace/your_files/00-visual-stack-07-hollys-face-still.png"
   },
   {
@@ -1157,10 +1157,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Visual stack still — 00-visual-stack-13-arrest-demo-flowing-still",
+   "name": "Visual stack still \u2014 00-visual-stack-13-arrest-demo-flowing-still",
    "path": "images/00-visual-stack-13-arrest-demo-flowing-still.png",
    "sha256": "2583ae7d2a52e8350fd238cd19254e17865de57381f23da46e3c28e51cedff52",
-   "source": "Nov 22 standard §B: your_files/00-visual-stack-* face stills",
+   "source": "Nov 22 standard \u00a7B: your_files/00-visual-stack-* face stills",
    "working_original": "/home/hatch/workspace/your_files/00-visual-stack-13-arrest-demo-flowing-still.png"
   },
   {
@@ -1168,10 +1168,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Visual stack still — 00-visual-stack-14-arrest-demo-arrested-still",
+   "name": "Visual stack still \u2014 00-visual-stack-14-arrest-demo-arrested-still",
    "path": "images/00-visual-stack-14-arrest-demo-arrested-still.png",
    "sha256": "fba6db1fa8c4dbc3571be2c9567c2992f10cf0c8d6090cc2015f20dc9c5e0f34",
-   "source": "Nov 22 standard §B: your_files/00-visual-stack-* face stills",
+   "source": "Nov 22 standard \u00a7B: your_files/00-visual-stack-* face stills",
    "working_original": "/home/hatch/workspace/your_files/00-visual-stack-14-arrest-demo-arrested-still.png"
   },
   {
@@ -1179,10 +1179,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Steampunk wallpaper face — art.jpg",
+   "name": "Steampunk wallpaper face \u2014 art.jpg",
    "path": "images/art.jpg",
    "sha256": "458bc3fb693b78c0d0d1b16ae86bdee972a0a2f34f58696dab0af92938648ee2",
-   "source": "Nov 22 standard §B: steampunk-wallpaper-face-2026-11-16/",
+   "source": "Nov 22 standard \u00a7B: steampunk-wallpaper-face-2026-11-16/",
    "working_original": "/home/hatch/workspace/your_files/steampunk-wallpaper-face-2026-11-16/art.jpg"
   },
   {
@@ -1190,10 +1190,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Steampunk wallpaper face — shot-360.png",
+   "name": "Steampunk wallpaper face \u2014 shot-360.png",
    "path": "images/shot-360.png",
    "sha256": "b5473729668cb3d9b43a60f65a766540a736f06aabd21e5a8a05322a2f437611",
-   "source": "Nov 22 standard §B: steampunk-wallpaper-face-2026-11-16/",
+   "source": "Nov 22 standard \u00a7B: steampunk-wallpaper-face-2026-11-16/",
    "working_original": "/home/hatch/workspace/your_files/steampunk-wallpaper-face-2026-11-16/shot-360.png"
   },
   {
@@ -1201,10 +1201,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Steampunk wallpaper face — shot-512.png",
+   "name": "Steampunk wallpaper face \u2014 shot-512.png",
    "path": "images/shot-512.png",
    "sha256": "c62590cce068afd5899ba5ac9edb0c96ab07bb1bc5cb7b1a955c32945723102f",
-   "source": "Nov 22 standard §B: steampunk-wallpaper-face-2026-11-16/",
+   "source": "Nov 22 standard \u00a7B: steampunk-wallpaper-face-2026-11-16/",
    "working_original": "/home/hatch/workspace/your_files/steampunk-wallpaper-face-2026-11-16/shot-512.png"
   },
   {
@@ -1212,10 +1212,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Steampunk wallpaper face — shot-motion-a.png",
+   "name": "Steampunk wallpaper face \u2014 shot-motion-a.png",
    "path": "images/shot-motion-a.png",
    "sha256": "e34d949188625d6e997159afe039c57ebd0df610042ff7106b9a616a8a3cc179",
-   "source": "Nov 22 standard §B: steampunk-wallpaper-face-2026-11-16/",
+   "source": "Nov 22 standard \u00a7B: steampunk-wallpaper-face-2026-11-16/",
    "working_original": "/home/hatch/workspace/your_files/steampunk-wallpaper-face-2026-11-16/shot-motion-a.png"
   },
   {
@@ -1223,10 +1223,10 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Steampunk wallpaper face — shot-motion-b.png",
+   "name": "Steampunk wallpaper face \u2014 shot-motion-b.png",
    "path": "images/shot-motion-b.png",
    "sha256": "e32e2521b4ca0621efa09fe12b7f5c395aed23dc54d8615202ced86a0de2e395",
-   "source": "Nov 22 standard §B: steampunk-wallpaper-face-2026-11-16/",
+   "source": "Nov 22 standard \u00a7B: steampunk-wallpaper-face-2026-11-16/",
    "working_original": "/home/hatch/workspace/your_files/steampunk-wallpaper-face-2026-11-16/shot-motion-b.png"
   },
   {
@@ -1234,7 +1234,7 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Lunar Lander — game (HTML, offline)",
+   "name": "Lunar Lander \u2014 game (HTML, offline)",
    "path": "games/lunar-lander.html",
    "sha256": "7dccc24360f003f8125d7add7b9ccc83c37fb88958b235cc872a7cd7d7d40ac6",
    "source": "Lunar Lander build, Nov 25 2026 (lunar-lander-build/game/); bench 13/13",
@@ -1245,7 +1245,7 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Lunar Lander — APK",
+   "name": "Lunar Lander \u2014 APK",
    "path": "games/lunar-lander.apk",
    "sha256": "9e7926ac1295236007700b2cee6cd6a69e3b45fb98dd6d6f5bcb47ab8a0ad7d8",
    "source": "Lunar Lander APK wrap, Nov 26 2026; package com.apexairsolutions.lunarlander, vc1/1.0",
@@ -1256,7 +1256,7 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing game — engine template",
+   "name": "Fishing game \u2014 engine template",
    "path": "games/engine_template.html",
    "sha256": "cd5f558bdc99d9dfc74ec6a1cf288b202176add7c1c602540c0c385b54b3b393",
    "source": "Fishing line build (fishing-line-build/engine_template.html)",
@@ -1267,7 +1267,7 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing game — dashboard board",
+   "name": "Fishing game \u2014 dashboard board",
    "path": "games/board.html",
    "sha256": "44e443813bb5431541b201ed39f857331f5672c4eacb59fe561a2b0f111b922a",
    "source": "Fishing line build (fishing-line-build/dashboard/)",
@@ -1278,10 +1278,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-blue-marlin",
+   "name": "Fishing \u2014 signed APK apex-fishing-blue-marlin",
    "path": "games/apex-fishing-blue-marlin.apk",
    "sha256": "c8f35c264a9e59124de9994bad6919f72e04068f048fb2340e4280ebe48dd3f9",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-blue-marlin.apk"
   },
   {
@@ -1289,10 +1289,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-bluegill",
+   "name": "Fishing \u2014 signed APK apex-fishing-bluegill",
    "path": "games/apex-fishing-bluegill.apk",
    "sha256": "e099887d36a3c261176fa1039a1a5b633229a7b0f6de77da2df3d8bb149c70d6",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-bluegill.apk"
   },
   {
@@ -1300,10 +1300,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-chinook-salmon",
+   "name": "Fishing \u2014 signed APK apex-fishing-chinook-salmon",
    "path": "games/apex-fishing-chinook-salmon.apk",
    "sha256": "21058f631838fa1fa8d80e68e0f752f1c0d425d8a68918470048e693fb96ae30",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-chinook-salmon.apk"
   },
   {
@@ -1311,10 +1311,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-dashboard",
+   "name": "Fishing \u2014 signed APK apex-fishing-dashboard",
    "path": "games/apex-fishing-dashboard.apk",
    "sha256": "11dee16a31fced5f07e062f28f3d215281d281d1a0e6fe35b8df47db16c1f67e",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-dashboard.apk"
   },
   {
@@ -1322,10 +1322,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-largemouth-bass",
+   "name": "Fishing \u2014 signed APK apex-fishing-largemouth-bass",
    "path": "games/apex-fishing-largemouth-bass.apk",
    "sha256": "833aacd598e43dbcdc3f80d9615c7621a33b0ee081341d85d614b9b7079a122e",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-largemouth-bass.apk"
   },
   {
@@ -1333,10 +1333,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-michigan-steelhead",
+   "name": "Fishing \u2014 signed APK apex-fishing-michigan-steelhead",
    "path": "games/apex-fishing-michigan-steelhead.apk",
    "sha256": "ff5f2d2c88ecffbcae386c90c6b346591eb1540387907c850b71abd4b202e278",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-michigan-steelhead.apk"
   },
   {
@@ -1344,10 +1344,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-muskie",
+   "name": "Fishing \u2014 signed APK apex-fishing-muskie",
    "path": "games/apex-fishing-muskie.apk",
    "sha256": "96d7460a6728227a35eb310f9031dd23a9fa8b1781d75983aa800dd8bc3d1a48",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-muskie.apk"
   },
   {
@@ -1355,10 +1355,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-northern-pike",
+   "name": "Fishing \u2014 signed APK apex-fishing-northern-pike",
    "path": "games/apex-fishing-northern-pike.apk",
    "sha256": "a567ac6e5914f2a07076bd5a22449b80bab2929c661ff4e04515beecdd1e2284",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-northern-pike.apk"
   },
   {
@@ -1366,10 +1366,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-rainbow-trout",
+   "name": "Fishing \u2014 signed APK apex-fishing-rainbow-trout",
    "path": "games/apex-fishing-rainbow-trout.apk",
    "sha256": "5db94cd190a76866332bd59bf727d83c69bdb7e60f0df294a1a97fe07a46c904",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-rainbow-trout.apk"
   },
   {
@@ -1377,10 +1377,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-smallmouth-bass",
+   "name": "Fishing \u2014 signed APK apex-fishing-smallmouth-bass",
    "path": "games/apex-fishing-smallmouth-bass.apk",
    "sha256": "6bc58bbdcc695a7c36050789422f27f76e42313464556925a1846a006733ece2",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-smallmouth-bass.apk"
   },
   {
@@ -1388,10 +1388,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing — signed APK apex-fishing-walleye",
+   "name": "Fishing \u2014 signed APK apex-fishing-walleye",
    "path": "games/apex-fishing-walleye.apk",
    "sha256": "d0e39959d13cfbe5a8946224eba45cdb23296e3f548760bbc9188c7462496d1d",
-   "source": "Nov 22 standard §B: fishing-line-build/container/out/ — the installable product",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/container/out/ \u2014 the installable product",
    "working_original": "/home/hatch/workspace/fishing-line-build/container/out/apex-fishing-walleye.apk"
   },
   {
@@ -1399,7 +1399,7 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Brickwall — game (HTML, offline)",
+   "name": "Apex Brickwall \u2014 game (HTML, offline)",
    "path": "games/apex-brickwall.html",
    "sha256": "bf793fac8fed933df7ccd299ca23916dfbcacf1e67fc1fea1eae2b8acfc09b49",
    "source": "Apex DNS Door arcade first build, Nov 26 2026 (apex-dns-door/games/brickwall.html); house-original paddle-and-blocks breaker; HTTP bench 14/14, play bench ALL PASS",
@@ -1410,10 +1410,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — blue-marlin",
+   "name": "Fishing watch face \u2014 blue-marlin",
    "path": "faces/blue-marlin.html",
    "sha256": "492a352e33ad3d00044cca8fcd2bff6fc311e50dfacb40dd3fe8f5dae2b135f0",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/blue-marlin.html"
   },
   {
@@ -1421,10 +1421,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — bluegill",
+   "name": "Fishing watch face \u2014 bluegill",
    "path": "faces/bluegill.html",
    "sha256": "598b131b035efd7292bae059a49836863b8a333b1984e6e8db571d636ff5dea6",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/bluegill.html"
   },
   {
@@ -1432,10 +1432,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — chinook-salmon",
+   "name": "Fishing watch face \u2014 chinook-salmon",
    "path": "faces/chinook-salmon.html",
    "sha256": "aaedad1d4650f9a72a7b31c4f37145a9c6ea30f1f0043eb6ca19816fb9e433c3",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/chinook-salmon.html"
   },
   {
@@ -1443,10 +1443,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — largemouth-bass",
+   "name": "Fishing watch face \u2014 largemouth-bass",
    "path": "faces/largemouth-bass.html",
    "sha256": "c509eb01dd16f78a7b898b4daa08669c396f825730f44909dee7618b6e612871",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/largemouth-bass.html"
   },
   {
@@ -1454,10 +1454,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — michigan-steelhead",
+   "name": "Fishing watch face \u2014 michigan-steelhead",
    "path": "faces/michigan-steelhead.html",
    "sha256": "b06a45242463f6518c1d176887a21bb77a4f18bcff8d0db6208e9f1d514171a4",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/michigan-steelhead.html"
   },
   {
@@ -1465,10 +1465,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — muskie",
+   "name": "Fishing watch face \u2014 muskie",
    "path": "faces/muskie.html",
    "sha256": "f2d402a0cf7689cd7d2e427bddd4f2b56f82086aea37bb8c6ffd1adcf382d45c",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/muskie.html"
   },
   {
@@ -1476,10 +1476,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — northern-pike",
+   "name": "Fishing watch face \u2014 northern-pike",
    "path": "faces/northern-pike.html",
    "sha256": "846c5b68c7db64ea46242d69a404be291f640cdfb1c6d5e569814b682f62d499",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/northern-pike.html"
   },
   {
@@ -1487,10 +1487,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — rainbow-trout",
+   "name": "Fishing watch face \u2014 rainbow-trout",
    "path": "faces/rainbow-trout.html",
    "sha256": "d9ced32962cc7b67d4a9d4edced392b27a185615820cefe626d147bcaa5de509",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/rainbow-trout.html"
   },
   {
@@ -1498,10 +1498,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — smallmouth-bass",
+   "name": "Fishing watch face \u2014 smallmouth-bass",
    "path": "faces/smallmouth-bass.html",
    "sha256": "a85177167d9dae530d00c4cad2c6cd4e57c640df6755aecadf885aae3b77effb",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/smallmouth-bass.html"
   },
   {
@@ -1509,10 +1509,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Fishing watch face — walleye",
+   "name": "Fishing watch face \u2014 walleye",
    "path": "faces/walleye.html",
    "sha256": "2639ea0b89697526665c2c9fd4dbe6035d948eb6bbdf0c0a1381289d18f14fba",
-   "source": "Nov 22 standard §B: fishing-line-build/faces/ — working watch-game faces",
+   "source": "Nov 22 standard \u00a7B: fishing-line-build/faces/ \u2014 working watch-game faces",
    "working_original": "/home/hatch/workspace/fishing-line-build/faces/walleye.html"
   },
   {
@@ -1520,7 +1520,7 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod Rat Rod — face APK with launcher icon (v1.2, vc3)",
+   "name": "Hot Rod Rat Rod \u2014 face APK with launcher icon (v1.2, vc3)",
    "path": "faces/hotrod-ratrod.apk",
    "sha256": "c081a6637ff2e57d38535c497d1574e66bf2e5d597d11f67d095ea71f8498672",
    "source": "Hot Rod icon fix, Nov 26 2026 (hotrod-icon-fix-2026-11-26/out/); face art bytes identical to shipped 1.1",
@@ -1531,7 +1531,7 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod Blown Drag — face APK with launcher icon (v1.2, vc3)",
+   "name": "Hot Rod Blown Drag \u2014 face APK with launcher icon (v1.2, vc3)",
    "path": "faces/hotrod-blown.apk",
    "sha256": "c597e1691849301bd085edf37fa4a4444d53e54d52fe03e22c8084697d7de63d",
    "source": "Hot Rod icon fix, Nov 26 2026 (hotrod-icon-fix-2026-11-26/out/); face art bytes identical to shipped 1.1",
@@ -1542,7 +1542,7 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod Full Coupe — face APK with launcher icon (v1.2, vc3)",
+   "name": "Hot Rod Full Coupe \u2014 face APK with launcher icon (v1.2, vc3)",
    "path": "faces/hotrod-coupe.apk",
    "sha256": "0c93d2db95f1f0b6f7a1f50a4fc6b66fdc9386e4da4fd53a143a71424a073873",
    "source": "Hot Rod icon fix, Nov 26 2026 (hotrod-icon-fix-2026-11-26/out/); face art bytes identical to shipped 1.1",
@@ -1553,10 +1553,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — hotrod-blown/icon-192-preview.png",
+   "name": "Hot Rod launcher icon \u2014 hotrod-blown/icon-192-preview.png",
    "path": "faces/icons/hotrod-blown/icon-192-preview.png",
    "sha256": "4af744145d152379a6a77b51293fea91421b2ed3181336985e17cb227f8e5328",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-blown/icon-192-preview.png"
   },
   {
@@ -1564,10 +1564,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-hdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-hdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-blown/mipmap-hdpi-ic_launcher.png",
    "sha256": "e66d2acde28c2a2acd025166c04a192b3d8086c7de2d32a189e9b88d4a1bc5d8",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-blown/res/mipmap-hdpi/ic_launcher.png"
   },
   {
@@ -1575,10 +1575,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-mdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-mdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-blown/mipmap-mdpi-ic_launcher.png",
    "sha256": "61d33f7e4ceced48ecff9e0ef6a1d4fb318c5ddaa72a12bb5fca8566b7a13c28",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-blown/res/mipmap-mdpi/ic_launcher.png"
   },
   {
@@ -1586,10 +1586,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-blown/mipmap-xhdpi-ic_launcher.png",
    "sha256": "3edf0bf917ec2429c9c761e249648f57ba13733977864b78d5ae460a3d0fc49a",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-blown/res/mipmap-xhdpi/ic_launcher.png"
   },
   {
@@ -1597,10 +1597,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xxhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xxhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-blown/mipmap-xxhdpi-ic_launcher.png",
    "sha256": "c7050367331a787ab18de06b55e31335696ca8e611c220f4677be377e9ab8767",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-blown/res/mipmap-xxhdpi/ic_launcher.png"
   },
   {
@@ -1608,10 +1608,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xxxhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xxxhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-blown/mipmap-xxxhdpi-ic_launcher.png",
    "sha256": "8cd9cb24662a9532466d916db5ca0c1eb615e649afaee6aba50fad11c4dde32f",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-blown/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -1619,10 +1619,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — hotrod-coupe/icon-192-preview.png",
+   "name": "Hot Rod launcher icon \u2014 hotrod-coupe/icon-192-preview.png",
    "path": "faces/icons/hotrod-coupe/icon-192-preview.png",
    "sha256": "ede68fdcd701f06b869a2b7a1de61b80fde5d21a81ef53a2644e05aeb8f8d24a",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-coupe/icon-192-preview.png"
   },
   {
@@ -1630,10 +1630,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-hdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-hdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-coupe/mipmap-hdpi-ic_launcher.png",
    "sha256": "9f7a8988cbcf0f33f5fe0e55ff903022bd6d2230490d4d6b57f262ba85bb6e6f",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-coupe/res/mipmap-hdpi/ic_launcher.png"
   },
   {
@@ -1641,10 +1641,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-mdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-mdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-coupe/mipmap-mdpi-ic_launcher.png",
    "sha256": "2c8f2e5a0d31bc560df3ac9c1c12a01634c8d25e0b0478dd50bb737e8e2365d4",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-coupe/res/mipmap-mdpi/ic_launcher.png"
   },
   {
@@ -1652,10 +1652,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-coupe/mipmap-xhdpi-ic_launcher.png",
    "sha256": "a9d3544ecf4ada7b55ef9bffc7b0963011f9fc38e563160e8eadd8031c4e7c43",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-coupe/res/mipmap-xhdpi/ic_launcher.png"
   },
   {
@@ -1663,10 +1663,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xxhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xxhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-coupe/mipmap-xxhdpi-ic_launcher.png",
    "sha256": "3829484d3cd2f55be330c56f89f29b32c10a6bf3236f955192f45ba3bcf63f65",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-coupe/res/mipmap-xxhdpi/ic_launcher.png"
   },
   {
@@ -1674,10 +1674,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xxxhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xxxhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-coupe/mipmap-xxxhdpi-ic_launcher.png",
    "sha256": "9d979cbb386330ab901562c1650283606e713e444e32a652e38f2eaeeb9c6e52",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-coupe/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -1685,10 +1685,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — hotrod-ratrod/icon-192-preview.png",
+   "name": "Hot Rod launcher icon \u2014 hotrod-ratrod/icon-192-preview.png",
    "path": "faces/icons/hotrod-ratrod/icon-192-preview.png",
    "sha256": "d86280374d8b86dd3ea64d39bdceb9ba0cb00c7ff2892bb6e5f8ee9cc28e372b",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-ratrod/icon-192-preview.png"
   },
   {
@@ -1696,10 +1696,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-hdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-hdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-ratrod/mipmap-hdpi-ic_launcher.png",
    "sha256": "2236df30510ca21599db13e319156c7e558bd6fb6006ffde424238617d950f6d",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-ratrod/res/mipmap-hdpi/ic_launcher.png"
   },
   {
@@ -1707,10 +1707,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-mdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-mdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-ratrod/mipmap-mdpi-ic_launcher.png",
    "sha256": "0a6ba68f8ec5421cce4dafe81f68ee8a37446793e61bbf6ab2d7ba5e976407b0",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-ratrod/res/mipmap-mdpi/ic_launcher.png"
   },
   {
@@ -1718,10 +1718,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-ratrod/mipmap-xhdpi-ic_launcher.png",
    "sha256": "ba116fc6ef1d3cae4f106f5e11eea2276f4ea8045c2729590559547f349cc06d",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-ratrod/res/mipmap-xhdpi/ic_launcher.png"
   },
   {
@@ -1729,10 +1729,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xxhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xxhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-ratrod/mipmap-xxhdpi-ic_launcher.png",
    "sha256": "db7cf2e168f329a832c98a4ea0b73e18b353e9feb6676ca9fac258c66dd18fe5",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-ratrod/res/mipmap-xxhdpi/ic_launcher.png"
   },
   {
@@ -1740,10 +1740,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod launcher icon — mipmap-xxxhdpi/ic_launcher.png",
+   "name": "Hot Rod launcher icon \u2014 mipmap-xxxhdpi/ic_launcher.png",
    "path": "faces/icons/hotrod-ratrod/mipmap-xxxhdpi-ic_launcher.png",
    "sha256": "ded53849c6225b7afd14d531df3d8b650fde52c865ca824cbf225c9e02345841",
-   "source": "Hot Rod icon fix, Nov 26 2026 — icon cropped from each face's own shipped artwork",
+   "source": "Hot Rod icon fix, Nov 26 2026 \u2014 icon cropped from each face's own shipped artwork",
    "working_original": "/home/hatch/workspace/hotrod-icon-fix-2026-11-26/icons/hotrod-ratrod/res/mipmap-xxxhdpi/ic_launcher.png"
   },
   {
@@ -1751,7 +1751,7 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Hot Rod icons — contact sheet",
+   "name": "Hot Rod icons \u2014 contact sheet",
    "path": "images/icon-contact-sheet.png",
    "sha256": "7687dd75240414af52f27fbbe9c8de52c592c5dba2d3b2665f7b180071bf39fa",
    "source": "Hot Rod icon fix, Nov 26 2026 (proof sheet)",
@@ -1762,7 +1762,7 @@
    "ingested": "2026-11-26",
    "kind": "images",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Signal Watch — launcher icon (xxxhdpi)",
+   "name": "Signal Watch \u2014 launcher icon (xxxhdpi)",
    "path": "images/ic_launcher.png",
    "sha256": "2939649c795af72fa88f142514e6016a527583127abd5f6ecefe31918ef157a1",
    "source": "Signal Watch wallpaper project (app/src/main/res/)",
@@ -1775,7 +1775,7 @@
    "kind_label": "WALLPAPER",
    "label": "Signal Watch Live Wallpaper is a live wallpaper from Apex Air Solutions for your phone or tablet. It turns your home screen into a signal command center: a live scope of the Wi-Fi around you, every network named with its strength, in board colours you pick. Price: $10. Find it in the Apex Library, on the faces shelf.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Signal Watch Live Wallpaper — v1.3 (vc6)",
+   "name": "Signal Watch Live Wallpaper \u2014 v1.3 (vc6)",
    "path": "faces/signal-watch-live-wallpaper.apk",
    "price_usd": 10,
    "sha256": "e1b70ac3322278d09f7464c7ab026f5efc9f9bee9cde44e56479f7773e2210eb",
@@ -1787,13 +1787,13 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "kind_label": "WALLPAPER",
-   "label": "Signal Watch TV Remote is a live wallpaper from Apex Air Solutions. It is the Signal Watch signal board with a working remote for Fire TV and Roku built in — the remote slides out of the wallpaper and runs the set — over a living sky from the I Saw A UAP face: anchored galaxies and a black hole, with a few little ships shooting at each other and aliens crawling along the bottom. Price: $10. Find it in the Apex Library, on the faces shelf.",
-   "licence": "Operator licence — remote shell module (executable script logic tier); charitable family build for Merry Pearson under the owner's direct order",
-   "name": "Signal Watch TV Remote — Merry Edition (vc11 / 1.3-merry.1)",
+   "label": "Signal Watch TV Remote is a live wallpaper from Apex Air Solutions. It is the Signal Watch signal board with a working remote for Fire TV and Roku built in \u2014 the remote slides out of the wallpaper and runs the set \u2014 over a living sky from the I Saw A UAP face: anchored galaxies and a black hole, with a few little ships shooting at each other and aliens crawling along the bottom. Price: $10. Find it in the Apex Library, on the faces shelf.",
+   "licence": "Operator licence \u2014 remote shell module (executable script logic tier); charitable family build for Merry Pearson under the owner's direct order",
+   "name": "Signal Watch TV Remote \u2014 Merry Edition (vc11 / 1.3-merry.1)",
    "path": "faces/signal-watch-live-wallpaper-merry.apk",
    "price_usd": 10,
    "sha256": "9f25ba2e047640079b4f08c4c267e83e09cbf7b3e8692e5dbde1241a1f57fecf",
-   "source": "Merry Edition, Nov 26 2026 — ULTRAVIOLET default + Fire TV and Roku remote drawer over the living ISAWAUAP battle background (anchored face composition, capped live layer); label 'Signal Watch TV Remote'",
+   "source": "Merry Edition, Nov 26 2026 \u2014 ULTRAVIOLET default + Fire TV and Roku remote drawer over the living ISAWAUAP battle background (anchored face composition, capped live layer); label 'Signal Watch TV Remote'",
    "working_original": "/home/hatch/workspace/signal-watch-wallpaper/merry-edition/signal-watch-live-wallpaper-merry.apk"
   },
   {
@@ -1802,12 +1802,12 @@
    "kind": "apps",
    "kind_label": "NATIVE APP",
    "label": "Apex God's Eye View is a native Android app from Apex Air Solutions. It shows the world on a live 3D globe with live data laid over it. Price: not set yet. Find it in the Apex Library, on the apps shelf.",
-   "licence": "MIT licence (code) — Bilawal Sidhu; Apex edition",
-   "name": "Apex God's Eye View — native app (vc2 / 1.0.1)",
+   "licence": "MIT licence (code) \u2014 Bilawal Sidhu; Apex edition",
+   "name": "Apex God's Eye View \u2014 native app (vc2 / 1.0.1)",
    "path": "apps/apex-gods-eye-view.apk",
    "price_usd": null,
    "sha256": "81fa77326dd600caa7b825e68c462b9e267f60991e6004532b3f9ac10eb647f3",
-   "source": "Apex God's Eye View build, Nov 25 2026 (gods-eye-apex/); package com.apexairsolutions.godseye; estate audit Nov 26 2026 §2",
+   "source": "Apex God's Eye View build, Nov 25 2026 (gods-eye-apex/); package com.apexairsolutions.godseye; estate audit Nov 26 2026 \u00a72",
    "working_original": "/home/hatch/workspace/gods-eye-apex/apex-gods-eye-view-v101.apk"
   },
   {
@@ -1817,11 +1817,11 @@
    "kind_label": "NATIVE APP",
    "label": "The Apex Multiplex Viewer is a native Android app from Apex Air Solutions. It floats live telemetry windows over your other apps, so your numbers stay in sight while you work. Price: not set yet. Find it in the Apex Library, on the apps shelf.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Multiplex Viewer (Widget Window) — native app (vc1 / 1.0)",
+   "name": "Apex Multiplex Viewer (Widget Window) \u2014 native app (vc1 / 1.0)",
    "path": "apps/apex-multiplex-viewer.apk",
    "price_usd": null,
    "sha256": "2699840f5a2a9c62719013f15114e384972021a5f35cb203e781b2a42982d243",
-   "source": "Apex Widget Window build, Nov 16 2026 (your_files/apex-widget-window-2026-11-16/); package com.apexairsolutions.widgetwindow; estate audit Nov 26 2026 §2",
+   "source": "Apex Widget Window build, Nov 16 2026 (your_files/apex-widget-window-2026-11-16/); package com.apexairsolutions.widgetwindow; estate audit Nov 26 2026 \u00a72",
    "working_original": "/home/hatch/workspace/your_files/apex-widget-window-2026-11-16/apex-widget-window.apk"
   },
   {
@@ -1831,11 +1831,11 @@
    "kind_label": "NATIVE APP",
    "label": "Apex Inertial Nav is a native Android app from Apex Air Solutions. It works out position and motion from the phone's own movement sensors. Price: not set yet. Find it in the Apex Library, on the apps shelf.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Inertial Nav — native app (vc1 / 1.0)",
+   "name": "Apex Inertial Nav \u2014 native app (vc1 / 1.0)",
    "path": "apps/apex-inertial-nav.apk",
    "price_usd": null,
    "sha256": "57ce46c7e01e958fd17fcaba5f7d6118c0c8ae4842af99c1ed8f64adb2f4c048",
-   "source": "Apex Inertial Nav build, Nov 23 2026 (your_files/); package com.apexairsolutions.inertialnav; estate audit Nov 26 2026 §2",
+   "source": "Apex Inertial Nav build, Nov 23 2026 (your_files/); package com.apexairsolutions.inertialnav; estate audit Nov 26 2026 \u00a72",
    "working_original": "/home/hatch/workspace/your_files/apex-inertial-nav-1.0.apk"
   },
   {
@@ -1845,11 +1845,11 @@
    "kind_label": "NATIVE APP",
    "label": "CB Compact 19 is a native Android app from Apex Air Solutions. It puts Encrypted CB channel 19 on one compact screen, text only, made for small screens. Price: not set yet. Find it in the Apex Library, on the apps shelf.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "CB Compact 19 — native app (vc1 / 1.0)",
+   "name": "CB Compact 19 \u2014 native app (vc1 / 1.0)",
    "path": "apps/cb-compact-19.apk",
    "price_usd": null,
    "sha256": "275bfaa2f27ab6b9fb1164637525111320a0be085a4a9b46db9d18d5c0d3ad92",
-   "source": "CB Compact 19 build, Nov 25 2026 (cb-compact-19/); package com.apexairsolutions.cbcompact19; estate audit Nov 26 2026 §2",
+   "source": "CB Compact 19 build, Nov 25 2026 (cb-compact-19/); package com.apexairsolutions.cbcompact19; estate audit Nov 26 2026 \u00a72",
    "working_original": "/home/hatch/workspace/cb-compact-19/cb-compact-19.apk"
   },
   {
@@ -1859,11 +1859,11 @@
    "kind_label": "NATIVE APP",
    "label": "The Apex Wi-Fi Analyzer is a native Android app from Apex Air Solutions. It scans the Wi-Fi around you and shows every network, its strength, and its channel in plain words. Price: $10. Find it in the Apex Library, on the apps shelf.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Wi-Fi Analyzer — native app (v1.3.1, vc5)",
+   "name": "Apex Wi-Fi Analyzer \u2014 native app (v1.3.1, vc5)",
    "path": "apps/apex-wifi-analyzer.apk",
    "price_usd": 10,
    "sha256": "4ab476e25d353f5515681e75fb306d2224abca069875c5e49fee82dcbeec8fb9",
-   "source": "Apex Wi-Fi Analyzer v1.3.1 build, Nov 23 2026 (your_files/); package com.apexairsolutions.wifianalyzer; estate audit Nov 26 2026 §2",
+   "source": "Apex Wi-Fi Analyzer v1.3.1 build, Nov 23 2026 (your_files/); package com.apexairsolutions.wifianalyzer; estate audit Nov 26 2026 \u00a72",
    "working_original": "/home/hatch/workspace/your_files/apex-wifi-analyzer-1.3.1.apk"
   },
   {
@@ -1871,9 +1871,9 @@
    "ingested": "2026-11-26",
    "kind": "documents",
    "kind_label": "DOCUMENT",
-   "label": "Custom live-action wallpapers, built to order, are a service from Apex Air Solutions. You name the gadgets and we build them into one living screen — a customizable Swiss Army knife style live wallpaper for your phone or tablet. Price: $150 flat. Find it in the Apex Library, on the documents shelf; order at sales@apexairsolutions.com.",
+   "label": "Custom live-action wallpapers, built to order, are a service from Apex Air Solutions. You name the gadgets and we build them into one living screen \u2014 a customizable Swiss Army knife style live wallpaper for your phone or tablet. Price: $150 flat. Find it in the Apex Library, on the documents shelf; order at sales@apexairsolutions.com.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Custom Live Wallpaper — built-to-order service offer ($150)",
+   "name": "Custom Live Wallpaper \u2014 built-to-order service offer ($150)",
    "path": "documents/custom-live-wallpaper-build-offer.md",
    "price_usd": 150,
    "sha256": "7f85bd4bfabaaf9b343a75af107c2c4dbbff2da8a845874c4ca838cfcc691747",
@@ -1885,10 +1885,10 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Holly's Dragon Egg Hatch — wireframe watch face (v1)",
+   "name": "Holly's Dragon Egg Hatch \u2014 wireframe watch face (v1)",
    "path": "faces/holly-dragon-egg-hatch-face.html",
    "sha256": "01bb216aa2c695e2c08d80f82cf08fea5393a7ef9e8f3c3278e1fbb32382b0c6",
-   "source": "Built Nov 9, 2026 for Holly (record: ~/memory/2026-11-09.md, 21:51 EST) — all-wireframe stroke-only dragon egg hatch face; 13 purples, zero pink; tap = peck, cracks creep ~1 stage/20 h (hatch ~4 days), dragon climbs out, rib-fan wings, smoke ring; bench passed (palette parity 13/13, 0 external refs, live interaction runs). Never hung; ingested Nov 26, 2026 for Holly's test bed. Original house dragon art — no third-party IP.",
+   "source": "Built Nov 9, 2026 for Holly (record: ~/memory/2026-11-09.md, 21:51 EST) \u2014 all-wireframe stroke-only dragon egg hatch face; 13 purples, zero pink; tap = peck, cracks creep ~1 stage/20 h (hatch ~4 days), dragon climbs out, rib-fan wings, smoke ring; bench passed (palette parity 13/13, 0 external refs, live interaction runs). Never hung; ingested Nov 26, 2026 for Holly's test bed. Original house dragon art \u2014 no third-party IP.",
    "working_original": "/home/hatch/workspace/your_files/holly-dragon-egg-hatch-face-v1-2026-11-09.html"
   },
   {
@@ -1896,12 +1896,12 @@
    "ingested": "2026-11-26",
    "kind": "faces",
    "kind_label": "WALLPAPER",
-   "label": "Holly Dragon Wallpaper is a live wallpaper from Apex Air Solutions, built for Holly. A big wireframe dragon chases its tail in the center of the screen, smaller purple dragons fly around it, and purple 0s and 1s fall like rain behind them — purples only, no pink. It needs no permissions and no network. Price: not set yet. Find it in the Apex Library, on the faces shelf.",
+   "label": "Holly Dragon Wallpaper is a live wallpaper from Apex Air Solutions, built for Holly. A big wireframe dragon chases its tail in the center of the screen, smaller purple dragons fly around it, and purple 0s and 1s fall like rain behind them \u2014 purples only, no pink. It needs no permissions and no network. Price: not set yet. Find it in the Apex Library, on the faces shelf.",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Holly Dragon Wallpaper — live wallpaper (v1.0)",
+   "name": "Holly Dragon Wallpaper \u2014 live wallpaper (v1.0)",
    "path": "faces/holly-dragon-wallpaper.apk",
    "sha256": "2927f413a3c417cc390918b353252900f254dfa05430845ae9a2672ad0d3bfa5",
-   "source": "Built Nov 25, 2026 to Holly's spec (record: ~/memory/2026-11-25.md) — tail-chasing wireframe dragon in the center, purple dragons flying in the background, purple 0/1 waterfall; package com.apexairsolutions.hollydragon, v1.0 (vc1); INSTALL-FACE CHECK passed (label 'Holly Dragon Wallpaper', dragon-ring icon); pixel audit zero pink, purples only; no permissions, no network, fully offline. Delivered in thread Nov 25; on-device grade still Holly's. Original house dragon art — no third-party IP.",
+   "source": "Built Nov 25, 2026 to Holly's spec (record: ~/memory/2026-11-25.md) \u2014 tail-chasing wireframe dragon in the center, purple dragons flying in the background, purple 0/1 waterfall; package com.apexairsolutions.hollydragon, v1.0 (vc1); INSTALL-FACE CHECK passed (label 'Holly Dragon Wallpaper', dragon-ring icon); pixel audit zero pink, purples only; no permissions, no network, fully offline. Delivered in thread Nov 25; on-device grade still Holly's. Original house dragon art \u2014 no third-party IP.",
    "working_original": "/home/hatch/workspace/holly-dragon-wallpaper/holly-dragon-wallpaper.apk"
   },
   {
@@ -1909,10 +1909,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Asteroids Deluxe — game (HTML, offline)",
+   "name": "Asteroids Deluxe \u2014 game (HTML, offline)",
    "path": "games/asteroids.html",
    "sha256": "40994c6d534249a0ac6ab63015eaadddd064ded534a9f4cac983cf86e6cc69c1",
-   "source": "Asteroids Deluxe build, Nov 26 2026 (asteroids-build/game/asteroids.html); vector asteroids with the refit satellite; bench 15/15; ingested Nov 26 2026 in the Door arcade deploy pass — the Door shelf copy is byte-identical",
+   "source": "Asteroids Deluxe build, Nov 26 2026 (asteroids-build/game/asteroids.html); vector asteroids with the refit satellite; bench 15/15; ingested Nov 26 2026 in the Door arcade deploy pass \u2014 the Door shelf copy is byte-identical",
    "working_original": "/home/hatch/workspace/asteroids-build/game/asteroids.html"
   },
   {
@@ -1920,10 +1920,10 @@
    "ingested": "2026-11-26",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Star Hunter — game (HTML, offline)",
+   "name": "Star Hunter \u2014 game (HTML, offline)",
    "path": "games/star-hunter.html",
    "sha256": "928bef60a7ded7fcac0c630ee923e6c470270cd3224cc347339929c4271e840b",
-   "source": "Star Hunter build v1.4, Nov 26 2026 (star-hunter-build/game/star-hunter.html); the night-sky assembly as a game — ring lock, spin pulse, named stars; ingested Nov 26 2026 in the Door arcade deploy pass — the Door shelf copy is byte-identical",
+   "source": "Star Hunter build v1.4, Nov 26 2026 (star-hunter-build/game/star-hunter.html); the night-sky assembly as a game \u2014 ring lock, spin pulse, named stars; ingested Nov 26 2026 in the Door arcade deploy pass \u2014 the Door shelf copy is byte-identical",
    "working_original": "/home/hatch/workspace/star-hunter-build/game/star-hunter.html"
   },
   {
@@ -1931,7 +1931,7 @@
    "ingested": "2026-11-27",
    "kind": "games",
    "licence": "House-made (Apex Air Solutions)",
-   "name": "Apex Fishing — The Ladder (one game, 10 fish, Holly's design)",
+   "name": "Apex Fishing \u2014 The Ladder (one game, 10 fish, Holly's design)",
    "path": "games/fishing-ladder.html",
    "sha256": "6e2fd13a95797360b13ab8630eeaa66c3930a139a1d76d8918696fecde461d46",
    "source": "Built Nov 27 2026 to Holly's design (one app, ladder of levels, new fish introduced as it goes) with the owner's live amendments: granular per-species detail, lure + technique system both sides, varied mounts and the Singing Billy (Big Mouth Billy Bass = the build's founding inspiration), persistent catch log with personal bests and same-size-twice callouts. Play bench ALL PASS (9 lines). Record: games/fishing-ladder-BUILD-RECORD.md",
@@ -2400,57 +2400,409 @@
    "bytes": 76323,
    "ingested": "2026-12-11",
    "kind": "faces",
-   "licence": "Operator licence — remote shell module (executable script logic tier); charitable family build for Merry Pearson under the owner's direct order",
+   "licence": "Operator licence \u2014 remote shell module (executable script logic tier); charitable family build for Merry Pearson under the owner's direct order",
    "name": "Signal Watch TV Remote - Merry Edition (vc11 / 1.3-merry.1, withdex stage)",
    "path": "/home/hatch/workspace/signal-watch-wallpaper/merry-edition/build/withdex.apk",
    "sha256": "cabc835d075654794e9088de4c628567208c5db65be04a9173c2fcd07b37e3b2",
    "source": "Signal Watch Merry Edition build (signal-watch-wallpaper/merry-edition/build/withdex.apk); package com.apexairsolutions.signalwatch, versionCode 11 / versionName 1.3-merry.1; minSdk 26 / targetSdk 35 read off the built file Dec 11 2026; withdex build stage of the Merry Edition build (the signed Merry Edition APK stands catalogued at the head of the line): launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 10 2026). Reference entry (leg-5 census repair, Dec 11 2026): no shelf copy.",
    "working_original": "/home/hatch/workspace/signal-watch-wallpaper/merry-edition/build/withdex.apk"
+  },
+  {
+   "bytes": 1164602,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Signal Scope 17 Bravo \u2014 native app (vc19 / 3.3.7-bravo.5-owner-perpetual)",
+   "path": "/home/hatch/workspace/your_files/17-bravo-vc19.apk",
+   "sha256": "012bb50126c393e807f306036a3ce9dec6414ec3cc37a6f6f1139d5182c8fdf2",
+   "source": "Signal Scope 17 Bravo build (your_files/17-bravo-vc19.apk); package com.apexairsolutions.bravo17, versionCode 19 / versionName 3.3.7-bravo.5-owner-perpetual; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/17-bravo-vc19.apk"
+  },
+  {
+   "bytes": 140097,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "ARVR Terminal \u2014 native app (vc4 / 4.0-native)",
+   "path": "/home/hatch/workspace/your_files/arvr-terminal-native-vc4.apk",
+   "sha256": "d90be45ef8ebf53f11d0760b2a6d89fabf0dd0d7ad3db79242415e22ef059f5c",
+   "source": "ARVR Terminal build (your_files/arvr-terminal-native-vc4.apk); package com.apexairsolutions.arvrterminal, versionCode 4 / versionName 4.0-native; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/arvr-terminal-native-vc4.apk"
+  },
+  {
+   "bytes": 136001,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "ARVR Terminal \u2014 native app (vc3 / 3.0-native)",
+   "path": "/home/hatch/workspace/your_files/arvr-terminal-native-vc3.apk",
+   "sha256": "1c079f74feeebdd7a784b6deb3a569fe0b775954a4bacf62f013d76a86841cb4",
+   "source": "ARVR Terminal build (your_files/arvr-terminal-native-vc3.apk); package com.apexairsolutions.arvrterminal, versionCode 3 / versionName 3.0-native; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/arvr-terminal-native-vc3.apk"
+  },
+  {
+   "bytes": 131905,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "ARVR Terminal \u2014 native app (vc2 / 2.0-native)",
+   "path": "/home/hatch/workspace/your_files/arvr-terminal-native-vc2.apk",
+   "sha256": "334aa2d404572fc9c89c4ff63188a8f9e293b41721b8f60151d17a7ee8ed1c04",
+   "source": "ARVR Terminal build (your_files/arvr-terminal-native-vc2.apk); package com.apexairsolutions.arvrterminal, versionCode 2 / versionName 2.0-native; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/arvr-terminal-native-vc2.apk"
+  },
+  {
+   "bytes": 95041,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "ARVR Terminal \u2014 native app (vc1 / 1.0-native)",
+   "path": "/home/hatch/workspace/your_files/arvr-terminal-native-vc1.apk",
+   "sha256": "b49a32cba3e06315c1b61f933d30ccbde28d2fbd8ba61a48ff6596106556c558",
+   "source": "ARVR Terminal build (your_files/arvr-terminal-native-vc1.apk); package com.apexairsolutions.arvrterminal, versionCode 1 / versionName 1.0-native; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/arvr-terminal-native-vc1.apk"
+  },
+  {
+   "bytes": 512957,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Boombox Radio - native app (vc16 / 16.0)",
+   "path": "/home/hatch/workspace/your_files/boombox-vc16.apk",
+   "sha256": "8ec0872a1caaee973520772fe94eff5e253cdbea27e005294e682fb56f340a95",
+   "source": "Boombox Radio build (your_files/boombox-vc16.apk); package com.apexairsolutions.boomboxradio, versionCode 16 / versionName 16.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/boombox-vc16.apk"
+  },
+  {
+   "bytes": 512957,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Boombox Radio - native app (vc15 / 15.0)",
+   "path": "/home/hatch/workspace/your_files/boombox-vc15.apk",
+   "sha256": "43e00e7d13c459b9fbbb32eaf4c22e3a4ef7eb169f4ba0ea80de50ce78ffd43e",
+   "source": "Boombox Radio build (your_files/boombox-vc15.apk); package com.apexairsolutions.boomboxradio, versionCode 15 / versionName 15.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/boombox-vc15.apk"
+  },
+  {
+   "bytes": 504765,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Boombox Radio - native app (vc14 / 14.0)",
+   "path": "/home/hatch/workspace/your_files/boombox-vc14.apk",
+   "sha256": "3cee344eacbb22a2aaa6452cc0d23afef816bb0de35877ec0a929a89ea4807d8",
+   "source": "Boombox Radio build (your_files/boombox-vc14.apk); package com.apexairsolutions.boomboxradio, versionCode 14 / versionName 14.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/boombox-vc14.apk"
+  },
+  {
+   "bytes": 504765,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Boombox Radio - native app (vc13 / 13.0)",
+   "path": "/home/hatch/workspace/your_files/boombox-vc13.apk",
+   "sha256": "270b4b223f266a94118891d786071ad1324a3c5b8ba603a0433a1b42087167fa",
+   "source": "Boombox Radio build (your_files/boombox-vc13.apk); package com.apexairsolutions.boomboxradio, versionCode 13 / versionName 13.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/boombox-vc13.apk"
+  },
+  {
+   "bytes": 119617,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc9 / 1.7)",
+   "path": "/home/hatch/workspace/dual360/dual360-vc9.apk",
+   "sha256": "1282efdaaa7baf47bfd2269d682b8240b0d4fc88cccac21bba4be3528fcc2b27",
+   "source": "DUAL360 build (dual360/dual360-vc9.apk); package com.apexairsolutions.dual360, versionCode 9 / versionName 1.7; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/dual360/dual360-vc9.apk"
+  },
+  {
+   "bytes": 119617,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc9 / 1.7, root copy)",
+   "path": "/home/hatch/workspace/dual360/dual360.apk",
+   "sha256": "1282efdaaa7baf47bfd2269d682b8240b0d4fc88cccac21bba4be3528fcc2b27",
+   "source": "DUAL360 build (dual360/dual360.apk); package com.apexairsolutions.dual360, versionCode 9 / versionName 1.7; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path The line's plain-named root file carries the vc9 build's bytes \u2014 byte-identical to dual360-vc9.apk (SHA-256 verified equal at both paths by direct hashing, Dec 24 2026); the vc1 / 1.0 build formerly standing at this path (catalogued Nov 28 2026) was superseded in place.",
+   "working_original": "/home/hatch/workspace/dual360/dual360.apk"
+  },
+  {
+   "bytes": 115521,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc8 / 1.6)",
+   "path": "/home/hatch/workspace/dual360/dual360-vc8.apk",
+   "sha256": "ad14d6bf7043108d706b3e1347401c73316afd82d8a65bbfbdd87af4f73c9dde",
+   "source": "DUAL360 build (dual360/dual360-vc8.apk); package com.apexairsolutions.dual360, versionCode 8 / versionName 1.6; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/dual360/dual360-vc8.apk"
+  },
+  {
+   "bytes": 147846180,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Rocco Offline S4 \u2014 native app (vc2 / 2.0)",
+   "path": "/home/hatch/workspace/your_files/rocco-offline-s4-vc2.apk",
+   "sha256": "ec5ff50b0fc4a6df3cee63f7d7026899a91c038f8d5c233877c36330f76ca082",
+   "source": "Rocco Offline S4 build (your_files/rocco-offline-s4-vc2.apk); package com.apexairsolutions.roccooffline, versionCode 2 / versionName 2.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/drawable-nodpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/rocco-offline-s4-vc2.apk"
+  },
+  {
+   "bytes": 147846180,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Rocco Offline S4 \u2014 native app (vc1 / 1.0)",
+   "path": "/home/hatch/workspace/your_files/rocco-offline-s4-vc1.apk",
+   "sha256": "fbf8f14b89f913a9f94a2920073b744e6a40d228420b3cacc846da0e9e1f2ae8",
+   "source": "Rocco Offline S4 build (your_files/rocco-offline-s4-vc1.apk); package com.apexairsolutions.roccooffline, versionCode 1 / versionName 1.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/drawable-nodpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/rocco-offline-s4-vc1.apk"
+  },
+  {
+   "bytes": 45566,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Wi-Fi SDR Analyzer \u2014 native app (vc6 / 6.0)",
+   "path": "/home/hatch/workspace/your_files/wifi-sdr-analyzer-vc6.apk",
+   "sha256": "318824bd0358f157e79151b39b483023281a6af720966a1442370e3de560d6e9",
+   "source": "Wi-Fi SDR Analyzer build (your_files/wifi-sdr-analyzer-vc6.apk); package com.apexairsolutions.wifisdranalyzer, versionCode 6 / versionName 6.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/drawable-nodpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/wifi-sdr-analyzer-vc6.apk"
+  },
+  {
+   "bytes": 49289,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc9 / 1.7, base stage)",
+   "path": "/home/hatch/workspace/dual360/build/base.apk",
+   "sha256": "4479ef5ea7695a4514cdbef73fd7bfbcfbbd51a8359ad37909b46782bc815dac",
+   "source": "DUAL360 build (dual360/build/base.apk); package com.apexairsolutions.dual360, versionCode 9 / versionName 1.7; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; base build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; no classes.dex in the archive; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path The base-stage seat at this path formerly carried the vc7 / 1.5 stage (catalogued Dec 11 2026); the file now standing here is the vc9 build's base stage, catalogued as found.",
+   "working_original": "/home/hatch/workspace/dual360/build/base.apk"
+  },
+  {
+   "bytes": 820916,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Apex Wi-Fi Analyzer \u2014 native app (vc6 / 1.4.0, aligned stage \u2014 build-sdk seat)",
+   "path": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/app-aligned.apk",
+   "sha256": "4158d79380315663870c7d7c6c68b46e500a2a95126287199837001d2195371d",
+   "source": "Apex Wi-Fi Analyzer continuous-scan build (apex-wifi-analyzer-continuous-scan/build-sdk/app-aligned.apk); package com.apexairsolutions.wifianalyzer, versionCode 6 / versionName 1.4.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; aligned build stage: no launcher icon declared in the file; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path Byte-identical to build-sdk/app-unsigned.apk at the same seat (one SHA-256 for both files).",
+   "working_original": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/app-aligned.apk"
+  },
+  {
+   "bytes": 820916,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Apex Wi-Fi Analyzer \u2014 native app (vc6 / 1.4.0, unsigned stage \u2014 build-sdk seat)",
+   "path": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/app-unsigned.apk",
+   "sha256": "4158d79380315663870c7d7c6c68b46e500a2a95126287199837001d2195371d",
+   "source": "Apex Wi-Fi Analyzer continuous-scan build (apex-wifi-analyzer-continuous-scan/build-sdk/app-unsigned.apk); package com.apexairsolutions.wifianalyzer, versionCode 6 / versionName 1.4.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; unsigned build stage: no launcher icon declared in the file; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path Byte-identical to build-sdk/app-aligned.apk at the same seat (one SHA-256 for both files).",
+   "working_original": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/app-unsigned.apk"
+  },
+  {
+   "bytes": 1031984,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Apex Wi-Fi Analyzer \u2014 native app (vc6 / 1.4.0, aligned stage \u2014 packaging seat)",
+   "path": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/packaging/app-aligned.apk",
+   "sha256": "88271703903a90e8aaf3fb306ce929446e00560905d25e040258597005e09126",
+   "source": "Apex Wi-Fi Analyzer continuous-scan build (apex-wifi-analyzer-continuous-scan/build-sdk/packaging/app-aligned.apk); package com.apexairsolutions.wifianalyzer, versionCode 6 / versionName 1.4.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; aligned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/packaging/app-aligned.apk"
+  },
+  {
+   "bytes": 1031960,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Apex Wi-Fi Analyzer \u2014 native app (vc6 / 1.4.0, unsigned stage \u2014 packaging seat)",
+   "path": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/packaging/app-unsigned.apk",
+   "sha256": "95baf51b6df6112bae87e67f46ac38519dfd0fa77039893501fd5fd2f991d42f",
+   "source": "Apex Wi-Fi Analyzer continuous-scan build (apex-wifi-analyzer-continuous-scan/build-sdk/packaging/app-unsigned.apk); package com.apexairsolutions.wifianalyzer, versionCode 6 / versionName 1.4.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; unsigned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/apex-wifi-analyzer-continuous-scan/build-sdk/packaging/app-unsigned.apk"
+  },
+  {
+   "bytes": 114423,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Cast Net \u2014 native app (vc2 / 1.0-phone, aligned stage)",
+   "path": "/home/hatch/workspace/cast-net-app-build/src/build-out/app-aligned.apk",
+   "sha256": "35e6e17b15c61488c846808ea64ffb80516a3d6d1825cf120ff67ee87faf9586",
+   "source": "Cast Net build (cast-net-app-build/src/build-out/app-aligned.apk); package com.apexairsolutions.castnet, versionCode 2 / versionName 1.0-phone; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; aligned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/cast-net-app-build/src/build-out/app-aligned.apk"
+  },
+  {
+   "bytes": 114399,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Cast Net \u2014 native app (vc2 / 1.0-phone, pkg stage)",
+   "path": "/home/hatch/workspace/cast-net-app-build/src/build-out/app-pkg.apk",
+   "sha256": "6de30390ac4f3a15fb724a307b0e106b2bc9ca076885ed38dada8a59ce185e0d",
+   "source": "Cast Net build (cast-net-app-build/src/build-out/app-pkg.apk); package com.apexairsolutions.castnet, versionCode 2 / versionName 1.0-phone; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; pkg build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/cast-net-app-build/src/build-out/app-pkg.apk"
+  },
+  {
+   "bytes": 90203,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Cast Net \u2014 native app (vc2 / 1.0-phone, unsigned stage)",
+   "path": "/home/hatch/workspace/cast-net-app-build/src/build-out/app-unsigned.apk",
+   "sha256": "fc9df289059e1740bbaed8aa437dbec635de8ed895ffb6c17eca5a1b817aefcf",
+   "source": "Cast Net build (cast-net-app-build/src/build-out/app-unsigned.apk); package com.apexairsolutions.castnet, versionCode 2 / versionName 1.0-phone; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; unsigned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; no classes.dex in the archive; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/cast-net-app-build/src/build-out/app-unsigned.apk"
+  },
+  {
+   "bytes": 40490456,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Apex God's Eye View \u2014 native app (vc2 / 1.0.1, aligned stage)",
+   "path": "/home/hatch/workspace/gods-eye-apex/container-work/native-fallback/app-aligned.apk",
+   "sha256": "fa8a0da4f80efe02efea2f47dfc845f4927c8b0fbc73dc9de2b695071f645a97",
+   "source": "Apex God's Eye View build (gods-eye-apex/container-work/native-fallback/app-aligned.apk); package com.apexairsolutions.godseye, versionCode 2 / versionName 1.0.1; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; aligned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/gods-eye-apex/container-work/native-fallback/app-aligned.apk"
+  },
+  {
+   "bytes": 40489905,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Apex God's Eye View \u2014 native app (vc2 / 1.0.1, unsigned stage)",
+   "path": "/home/hatch/workspace/gods-eye-apex/container-work/native-fallback/app-unsigned.apk",
+   "sha256": "0a809774393bb73f766dfe5119c1ded0c3474b755bbf8a4dea763a6d3f72052c",
+   "source": "Apex God's Eye View build (gods-eye-apex/container-work/native-fallback/app-unsigned.apk); package com.apexairsolutions.godseye, versionCode 2 / versionName 1.0.1; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; unsigned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/gods-eye-apex/container-work/native-fallback/app-unsigned.apk"
+  },
+  {
+   "bytes": 207016,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Cryptid CB 19V \u2014 native app (vc11 / 4.1.3, aligned stage)",
+   "path": "/home/hatch/workspace/ptt-burst-build/src/build-out/app-aligned.apk",
+   "sha256": "0164fec1b1e44847b63a327e43c5de6c0b134ca0011a1c34c41a6c58c47df81d",
+   "source": "Cryptid CB 19V build (ptt-burst-build/src/build-out/app-aligned.apk); package com.apexairsolutions.cryptidcb, versionCode 11 / versionName 4.1.3; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; aligned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/ptt-burst-build/src/build-out/app-aligned.apk"
+  },
+  {
+   "bytes": 206996,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Cryptid CB 19V \u2014 native app (vc11 / 4.1.3, pkg stage)",
+   "path": "/home/hatch/workspace/ptt-burst-build/src/build-out/app-pkg.apk",
+   "sha256": "a729a8cc2bf368963ca1aa96ea0f6069d1e3164876d1e948fc69a5fa3f69f05a",
+   "source": "Cryptid CB 19V build (ptt-burst-build/src/build-out/app-pkg.apk); package com.apexairsolutions.cryptidcb, versionCode 11 / versionName 4.1.3; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; pkg build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/ptt-burst-build/src/build-out/app-pkg.apk"
+  },
+  {
+   "bytes": 143071,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Cryptid CB 19V \u2014 native app (vc11 / 4.1.3, unsigned stage)",
+   "path": "/home/hatch/workspace/ptt-burst-build/src/build-out/app-unsigned.apk",
+   "sha256": "350e2ef04cfb7113d6c8e298bcd82ff3d8e9029b9c055d5e71b2c6fa0551e9a0",
+   "source": "Cryptid CB 19V build (ptt-burst-build/src/build-out/app-unsigned.apk); package com.apexairsolutions.cryptidcb, versionCode 11 / versionName 4.1.3; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; unsigned build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; no classes.dex in the archive; unsigned build-stage file (apksigner: DOES NOT VERIFY); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/ptt-burst-build/src/build-out/app-unsigned.apk"
+  },
+  {
+   "bytes": 33278,
+   "ingested": "2026-12-24",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "Rocco Terminal \u2014 native app (vc3 / 3.0)",
+   "path": "/home/hatch/workspace/your_files/rocco-terminal-vc3.apk",
+   "sha256": "bbb29abdce4d27cab5abbaf2b9a85a0662f08258714f0cfe8944bfe780e27b86",
+   "source": "Rocco Terminal build (your_files/rocco-terminal-vc3.apk); package com.apexairsolutions.roccoterminal, versionCode 3 / versionName 3.0; minSdk 26 / targetSdk 35 read off the built file Dec 24 2026; launcher icon declared (res/drawable-nodpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (apksigner verified Dec 24 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 24 2026). REFERENCE ENTRY (leg-5 census repair, Dec 24 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/your_files/rocco-terminal-vc3.apk"
+  },
+  {
+   "bytes": 123713,
+   "ingested": "2026-12-30",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc10 / 1.8)",
+   "path": "/home/hatch/workspace/dual360/dual360-vc10.apk",
+   "sha256": "8a30836605987811a0d14d91f8278d781bfb807d17dcd6bf982aa9159ff31039",
+   "source": "DUAL360 build (dual360/dual360-vc10.apk); package com.apexairsolutions.dual360, versionCode 10 / versionName 1.8; minSdk 26 / targetSdk 35 read off the built file Dec 30 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (signer certificate read off the built file Dec 30 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 29 2026). REFERENCE ENTRY (leg-5 census repair, Dec 30 2026): no shelf copy \u2014 the canonical file stands at the working-original path",
+   "working_original": "/home/hatch/workspace/dual360/dual360-vc10.apk"
+  },
+  {
+   "bytes": 123713,
+   "ingested": "2026-12-30",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc10 / 1.8, root copy)",
+   "path": "/home/hatch/workspace/dual360/dual360.apk",
+   "sha256": "8a30836605987811a0d14d91f8278d781bfb807d17dcd6bf982aa9159ff31039",
+   "source": "DUAL360 build (dual360/dual360.apk); package com.apexairsolutions.dual360, versionCode 10 / versionName 1.8; minSdk 26 / targetSdk 35 read off the built file Dec 30 2026; launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; classes.dex present; signed with the house cert ba467d6d3353207fc50da5f719b1621ee72f53c2de8a0e8519d4e1c2d20d5add (signer certificate read off the built file Dec 30 2026); named in the written record (CLOSE-CHECK leg-5 finding, Dec 29 2026). REFERENCE ENTRY (leg-5 census repair, Dec 30 2026): no shelf copy \u2014 the canonical file stands at the working-original path. The line's plain-named root file carries the vc10 build's bytes \u2014 byte-identical to dual360-vc10.apk (SHA-256 verified equal at both paths by direct hashing, Dec 30 2026); the vc9 / 1.7 build formerly standing at this path (catalogued Dec 24 2026) was superseded in place.",
+   "working_original": "/home/hatch/workspace/dual360/dual360.apk"
+  },
+  {
+   "bytes": 49289,
+   "ingested": "2026-12-30",
+   "kind": "apps",
+   "licence": "House-made (Apex Air Solutions)",
+   "name": "DUAL360 - native app (vc10 / 1.8, base stage)",
+   "path": "/home/hatch/workspace/dual360/build/base.apk",
+   "sha256": "20b429687549ed4a9b1a750c51483ec628098d06c843443b47ea980fa23690fb",
+   "source": "DUAL360 build (dual360/build/base.apk); package com.apexairsolutions.dual360, versionCode 10 / versionName 1.8; minSdk 26 / targetSdk 35 read off the built file Dec 30 2026; base build stage: launcher icon declared (res/mipmap-xxxhdpi-v4/ic_launcher.png) and present in the archive; no classes.dex in the archive; unsigned build-stage file (no signature in the archive); named in the written record (CLOSE-CHECK leg-5 finding, Dec 29 2026). REFERENCE ENTRY (leg-5 census repair, Dec 30 2026): no shelf copy \u2014 the canonical file stands at the working-original path. The base-stage seat at this path formerly carried the vc9 / 1.7 stage (catalogued Dec 24 2026); the file now standing here is the vc10 build's base stage, catalogued as found.",
+   "working_original": "/home/hatch/workspace/dual360/build/base.apk"
   }
  ],
  "library": "Apex Library",
  "missing": [
   {
    "kind": "video",
-   "name": "Shot of the Day — Signal Watch Live Wallpaper (Nov 25)",
+   "name": "Shot of the Day \u2014 Signal Watch Live Wallpaper (Nov 25)",
    "source_record": "YouTube video ADYSwUfi3zM, shared to the Advertising Circle Nov 25 2026; no file found on disk at founding",
-   "status": "MISSING — delivered, no local file"
+   "status": "MISSING \u2014 delivered, no local file"
   },
   {
    "kind": "video",
    "name": "Shot of the Day Phase E (Nov 25 evening)",
    "source_record": "YouTube video toacn_JAS-w, posted PUBLIC Nov 25 2026; no file found on disk at founding",
-   "status": "MISSING — delivered, no local file"
+   "status": "MISSING \u2014 delivered, no local file"
   },
   {
    "kind": "video",
    "name": "Evening live replay (Nov 25)",
    "source_record": "YouTube video pOHvQA8sefw, changed Private to Public Nov 25 2026; no file found on disk at founding",
-   "status": "MISSING — delivered, no local file"
+   "status": "MISSING \u2014 delivered, no local file"
   },
   {
    "kind": "images/textures",
    "name": "Poly Haven asset pieces",
-   "source_record": "Nov 22 standard §C: adopted CC0 (Poly Haven); no downloaded pieces found on disk at founding",
-   "status": "MISSING — adopted library, no pieces on disk"
+   "source_record": "Nov 22 standard \u00a7C: adopted CC0 (Poly Haven); no downloaded pieces found on disk at founding",
+   "status": "MISSING \u2014 adopted library, no pieces on disk"
   },
   {
    "kind": "images/textures",
    "name": "ambientCG asset pieces",
-   "source_record": "Nov 22 standard §C: adopted CC0 1.0 (ambientCG); no downloaded pieces found on disk at founding",
-   "status": "MISSING — adopted library, no pieces on disk"
+   "source_record": "Nov 22 standard \u00a7C: adopted CC0 1.0 (ambientCG); no downloaded pieces found on disk at founding",
+   "status": "MISSING \u2014 adopted library, no pieces on disk"
   },
   {
    "kind": "images/textures",
    "name": "Kenney asset pieces",
-   "source_record": "Nov 22 standard §C: adopted CC0 (Kenney); no downloaded pieces found on disk at founding",
-   "status": "MISSING — adopted library, no pieces on disk"
+   "source_record": "Nov 22 standard \u00a7C: adopted CC0 (Kenney); no downloaded pieces found on disk at founding",
+   "status": "MISSING \u2014 adopted library, no pieces on disk"
   },
   {
    "kind": "images/textures",
    "name": "Quaternius asset pieces",
-   "source_record": "Nov 22 standard §C: adopted CC0 per-pack (Quaternius); no downloaded pieces found on disk at founding",
-   "status": "MISSING — adopted library, no pieces on disk"
+   "source_record": "Nov 22 standard \u00a7C: adopted CC0 per-pack (Quaternius); no downloaded pieces found on disk at founding",
+   "status": "MISSING \u2014 adopted library, no pieces on disk"
   }
  ]
 }
